@@ -1,6 +1,6 @@
 # 演讲清单 Talks Reading List（按跨模型共识 + 领域轮换排序）
 
-BigCat 人工维护的必读演讲清单。来源：**三家旗舰模型独立选片**（Claude Opus 5 / OpenAI GPT-5.5 / Google Gemini 3.1 Pro，2026-09-13），每家 25 场（20 场对准兴趣 + 5 场 surprise），标准是「思想密度 + 原创洞见 + 影响力」而非播放量；按演讲去重后 53 场，剔除无免费全文的 2 场，余 51 场。**每条的逐字稿链接均实测可读**（TED 官方 transcript 用 `tools/ted_transcript.py` 抓）。
+BigCat 人工维护的必读演讲清单。来源：**三家旗舰模型独立选片**（Claude Opus 5 / OpenAI GPT-5.5 / Google Gemini 3.1 Pro，2026-09-13），每家 25 场（20 场对准兴趣 + 5 场 surprise），标准是「思想密度 + 原创洞见 + 影响力」而非播放量；按演讲去重后 53 场，剔除无免费全文的 2 场，余 51 场；2026-10-16 加入公开课单元 11 期；2026-12-14 补入 5 场 2019–2026 里程碑演讲（规避 `podcast-deepread` 人物专题与 `nobel-prizes` 2020–2026 重叠），目前共 56 场常规演讲 + 11 期公开课 = 67 期。**每条的逐字稿链接均实测可读**（TED 官方 transcript 用 `tools/ted_transcript.py` 抓）。
 
 > **选题 / 编号规则**
 > - **严格从上往下取第一个未做的 slug**。顺序已排好：票数为主序，同票按三家名次加权分，再强制领域交错（意识类互隔 ≥4 期），`[surprise]` 约每 4 期一个。**照顺序写，别跳序。**
@@ -321,3 +321,28 @@ BigCat 人工维护的必读演讲清单。来源：**三家旗舰模型独立�
   - 用东西南北而非左右说话的原住民方向感惊人：语言如何塑造思维，以及弱版与强版假说之争。
   - transcript: <https://www.ted.com/talks/lera_boroditsky_how_language_shapes_the_way_we_think/transcript>
   - slug: `boroditsky-language-thought`
+
+- **Michael Levin** — The electrical blueprints that orchestrate life · TED · 2020 · 生物学 / 形态发生 · 补入（含 Chris Anderson 问答）
+  - DNA 只是硬件零件表，细胞间的生物电网络才是决定长出头还是尾的软件层——以及异种机器人揭示的底层认知。
+  - transcript: <https://www.ted.com/talks/michael_levin_the_electrical_blueprints_that_orchestrate_life/transcript>
+  - slug: `levin-electrical-blueprints`
+
+- **Fei-Fei Li（李飞飞）** — With spatial intelligence, AI will understand the real world · TED · 2024 · AI / 空间智能 · 补入
+  - 大语言模型只是黑暗中的文字匠；看见并与三维物理世界交互的空间智能，才是通向真实世界理解的脚手架。
+  - transcript: <https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript>
+  - slug: `fei-fei-li-spatial-intelligence`
+
+- **Yejin Choi** — Why AI is incredibly smart — and shockingly stupid · TED · 2023 · AI / 常识推理 · 补入
+  - 能考过律师资格却屡屡栽在日常常识上的「新智能物种」：人类学习不是预测下一个词，而是理解世界如何运转。
+  - transcript: <https://www.ted.com/talks/yejin_choi_why_ai_is_incredibly_smart_and_shockingly_stupid/transcript>
+  - slug: `yejin-choi-ai-commonsense`
+
+- **Jennifer Doudna** — CRISPR's next advance is bigger than you think · TED · 2023 · 生命科学 / 基因编辑 · 补入
+  - 基因编辑的下一步不只是改人类 DNA，而是精准编辑微生物组——从哮喘、阿尔茨海默病到温室气体减排的新战场。
+  - transcript: <https://www.ted.com/talks/jennifer_doudna_crispr_s_next_advance_is_bigger_than_you_think/transcript>
+  - slug: `doudna-crispr-microbiome`
+
+- **Olga Tokarczuk** — The Tender Narrator · 诺贝尔文学奖（2018 奖，2019 年 12 月发表） · 2019 · 文学 / 叙事 · 补入 [surprise]
+  - 碎片化的当代失去了整体叙事能力；我们需要一种跨出第一人称边界的「温柔叙述者」（第四人称），把万物重新织回关系里。
+  - transcript: <https://www.nobelprize.org/prizes/literature/2018/tokarczuk/lecture/>
+  - slug: `tokarczuk-tender-narrator`
