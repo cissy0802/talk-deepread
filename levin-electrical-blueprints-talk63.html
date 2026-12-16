@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Michael Levin ·《The electrical blueprints that orchestrate life》— 细胞记得该长成什么</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="langbar"><a href="levin-electrical-blueprints-talk63.en.html">English →</a></div>
+<header>
+<div class="kicker">TED · 2020</div>
+<h1>砍掉两个头，它还长出两个头：细胞记得「该长成什么」，记忆不在 DNA 里</h1>
+<p class="sub">Michael Levin ·《The electrical blueprints that orchestrate life》</p>
+<div class="modebar"><button class="on" id="btn-pop">精华版</button><button id="btn-deep">完整版</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>屏幕上是一条扁虫，身体两端各长着一个头。主持人 Chris Anderson 忍不住问：两个头的虫子日子过得怎么样？三维视野是好消息，坏消息是不是得从两张嘴拉屎？Michael Levin 一本正经地答：它们靠身体中段一根叫咽（pharynx）的管子排泄，「They're completely happy, I think.」（它们挺开心的，我觉得。）</p>
+<p>笑完之后，Levin 讲了这场对话里最重的一个实验。把这条双头虫的两个头都切掉，只留中间一段完全正常的身体。它的基因组一个碱基都没改过。按教科书，它该长回一个头、一条尾巴。结果它在清水里又长出了两个头，再切，还是两个。他的结论是：</p>
+<blockquote><span class="en">The pattern memory to which these animals will regenerate after damage has been permanently rewritten.</span><span class="zh">这些动物受伤后照着去再生的那份「图样记忆」，被永久改写了。</span><cite>— Michael Levin，TED，2020</cite></blockquote>
+<p>这就是整场演讲的骨架。通常的说法是 DNA 是生命的软件，Levin 说不对：DNA 只规定每个细胞有哪些蛋白质零件，是「硬件」；真正决定「这里长头、那里长尾、长到多大就停」的，是细胞之间用电压交换的信息，一层跑在基因硬件上的「软件」。所有细胞，不只是神经元，都有膜电位（membrane voltage），都靠离子通道（ion channel）这些「小晶体管」彼此通话。他们不通电，只用药物开关细胞自带的通道，就把「地图」改成了两个头。</p>
+<p>他接着演示：五官打乱的「毕加索蝌蚪」长回大体正常的青蛙脸；蝌蚪肠道上打开一个离子通道，就长出一只眼睛；青蛙皮肤细胞离开身体，自己拼成会划水、走迷宫的 xenobot。他的宏愿是：先天缺陷、衰老、创伤、癌症，归根到底都是「细胞没长成你想要的样子」，读懂电信号就能跟细胞群商量。</p>
+<p>台上没说的是比例。原始论文里，药物处理后只有约 25% 的碎片长出两个头，约 72% 看起来正常，可这些虫再切，仍有 23% 长出两个头。想把双头虫「写回」单头，只成功了 34%。毕加索蝌蚪的下巴确实挪回去了，眼睛却几乎没变。「它们能用这些眼睛看见」那句话，背后的实验用的是手术移植的眼睛，不是靠电信号长出来的那种，而且 31 只里只有 6 只学会了。</p>
+<p>后来呢？现象这一层大体站住了：离子通道和膜电位能改变器官的形状和大小，独立实验室在斑马鱼鳍上也看到了。2022 年，Levin 和合作者让成年青蛙在 24 小时药物处理后花 18 个月长回了一条后腿，用的是五种小分子药，不是改电压。但「DNA 是硬件、电是软件」这个大框架，以及「正常化肿瘤」「战胜衰老」的许诺，截至 2026 年底还没走出青蛙和培养皿。批评者 Johannes Jäger 说他不怀疑这些实验本身，他反对的是 Levin 往上面盖的那座「细胞智能」大厦。判词：<strong>部分站住</strong>。</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>演讲</b> The electrical blueprints that orchestrate life · <b>场合</b> TED 对话（与 Chris Anderson），录于 2020-05-18 · <b>时长</b> 约 19 分钟 · <b>全文</b> <a href="https://www.ted.com/talks/michael_levin_the_electrical_blueprints_that_orchestrate_life/transcript">TED 官方逐字稿</a></div>
+<h2>那一刻</h2>
+<p>两个头的扁虫在屏幕上爬。Chris Anderson 问出了全场都想问的那个问题：</p>
+<blockquote><span class="en">The good news is you have this amazing three-dimensional view of the world, but the bad news is you have to poop through both of your mouths?</span><span class="zh">好消息是你有一个超棒的三维世界视野，坏消息是你得用两张嘴拉屎？</span><cite>— Chris Anderson，TED，2020</cite></blockquote>
+<p>Levin 没笑场：涡虫靠身体中段的咽排泄，两个头的虫完全能活，只是两个头不太合作，吃不好饭。然后他顺手丢下一句：这些虫基本是不死的。</p>
+<p>这个笑点之所以要紧，是因为它前面那个实验：这条虫的基因组和野生型一模一样，砍掉两个头，它在清水里又长出两个头。<strong>它身上「该有几个头」的那份信息，看来不在 DNA 里。</strong>整场对话就压在这一点上。</p>
+<h2>讲的人，和那一年</h2>
+<p>Michael Levin 是塔夫茨大学（Tufts）的生物学家，本科读计算机科学和生物，说起细胞来张口就是「硬件」「软件」「子程序」。上世纪 90 年代他在哈佛读遗传学博士，做的是胚胎怎么分出左和右；后来的二十多年，他把一个冷门问题做成了自己的招牌：细胞之间的电信号到底在干什么。</p>
+<p>这场 TED 录于 2020 年 5 月 18 日，形式是 Anderson 当提问人的对话，配大量实验视频，2021 年 3 月才上线。时机很巧：四个月前，2020 年 1 月，Levin 和佛蒙特大学 Josh Bongard 实验室刚在 PNAS 发表了第一批 xenobot，「活体机器人」上了全世界的新闻。Anderson 一路用「这太激进了」「我理解得对吗」替普通观众追问。</p>
+<p>「生物电」本身不新，几十年前就有人测到伤口和胚胎里的离子电流，但它长期是边缘话题，主流走的是基因和化学信号分子。Levin 的不同在于用分子工具开关具体的离子通道，看形态怎么变，再把结果说成一门可以「编程」的语言。</p>
+<h2>术语表 · Glossary</h2>
+<div class="glossary"><ul>
+<li><b>膜电位（membrane voltage, Vmem）</b>：细胞膜内外的电压差。神经细胞靠它放电，但所有细胞都有。</li>
+<li><b>离子通道（ion channel）</b>：细胞膜上让钠、钾、氢等离子进出的蛋白质小孔。Levin 叫它们「小晶体管」。</li>
+<li><b>缝隙连接（gap junction）</b>：相邻细胞之间的直连孔道，让电信号和小分子在细胞间传递。</li>
+<li><b>涡虫（planarian）</b>：一种扁虫，切成碎块，每块都能长回完整的虫。</li>
+<li><b>形态发生（morphogenesis）</b>：身体从一团细胞长出形状和器官的过程。</li>
+<li><b>xenobot</b>：用非洲爪蟾（Xenopus）胚胎细胞拼出的毫米级小体，名字取自 Xenopus。</li>
+</ul></div>
+<h2>这场演讲，讲透</h2>
+<p>Anderson 开场就把靶子立好了：我们大多数人以为 DNA 是建造身体这个硬件的软件。Levin 的第一刀是把这个比喻翻过来：DNA 告诉每个细胞该有哪些蛋白质，规定的是<strong>每个细胞的硬件</strong>。那么，是谁在管更大尺度的形状？</p>
+<p>他用的第一个证据是蝌蚪变青蛙。蝌蚪变态时整张脸要重排，眼睛、鼻孔、下巴都要挪位。旧的理解是这是一套写死的动作。可他们做了「毕加索蝌蚪」，下巴歪到一边、眼睛长到头顶，五官全乱，结果「these tadpoles make largely normal frog faces」（这些蝌蚪长出了大体正常的青蛙脸）。他的解释是：</p>
+<blockquote><span class="en">this system, like many living systems, is not a hardwired set of movements, but actually works to reduce the error between what's going on now and what it knows is a correct frog face configuration.</span><span class="zh">这个系统和许多生命系统一样，不是一套写死的动作，而是在不断缩小「现在的样子」和「它知道的正确青蛙脸」之间的误差。</span><cite>— Michael Levin，TED，2020</cite></blockquote>
+<p>他把这种灵活应对叫作「智能」。</p>
+<p>第二步，载体是什么？他的答案是非神经的生物电：所有细胞都用电信号交流。他放了一段青蛙早期胚胎的延时影像，颜色显示每个细胞的电压，说细胞们正在商量谁做头、谁做尾。Anderson 用自己学编程的经历接住：早年得直接写机器码，后来有了高级语言；生物学是不是一直在写「机器码」？Levin 说完全正确：1940 年代要让计算机干别的事得重新接线，后来的革命是发现硬件足够好时，只给输入、不动硬件。「and I'm going to tell you that biological hardware is absolutely good enough」（我可以告诉你，生物的硬件绝对够好）。</p>
+<p>第三步是涡虫，整场的高潮。涡虫切成两百多块，每块都长回完整的虫。切下的中段里有一条头到尾的电压梯度，告诉碎块头尾各要几个。关键限定他特意强调了：「we don't apply electricity」（我们没有通电），而是用药物开关每个细胞自带的离子通道，把电路推到「长两个头」或「不长头」的状态。接着是那个「完全疯狂」的实验：切掉双头虫的两个头，留下基因组未经编辑的正常中段，放进清水，它们一次次地长回两个头；而且他们还能不改基因把它们「写回」一个头。在他看来，这正符合「记忆」的定义：长期稳定，又可改写。</p>
+<p>「两张嘴」玩笑之后，Levin 转向医学：涡虫没有年龄上限，再生不只是长新细胞，还是知道什么时候停；掌握这种控制，「you could defeat aging as well as traumatic injury」（就能战胜衰老和创伤）。为了说明这不是涡虫的独门把戏，他放出一只肠道上长着眼睛的蝌蚪：打开一个特定离子通道，让肠道细胞进入「造眼」的电状态，它们就造出一只带视神经、晶状体、视网膜的眼睛，「They can see, by the way, out of these eyes.」（顺便说，它们能用这些眼睛看见。）我们不知道怎么一步步搭出眼睛，也不需要知道，身体自己会，只要找到触发「造眼子程序」的电模式。</p>
+<p>第四步是 xenobot，一个「奇怪的预言」：如果细胞真愿意朝某张地图去搭建，那把基因没改过的青蛙细胞从身体里放出来，它们会搭出什么？答案是一种全新的小身体。原本用来在青蛙皮肤表面推黏液的纤毛，被它们拿来划水，于是会动、会走迷宫，游到一半还会自己掉头。</p>
+<blockquote><span class="en">Keep in mind, this is just skin. There is no nervous system. There is no brain. This is just skin.</span><span class="zh">记住，这只是皮肤。没有神经系统，没有大脑。这只是皮肤。</span><cite>— Michael Levin，TED，2020</cite></blockquote>
+<p>他还提到和 Bongard 实验室的合作：形状先在计算机里演化，再在实验室里做出来，他说这是他所知地球上唯一一种在电脑里而不是在生物圈里完成演化的生物。他说应用可以是清理毒素、收集癌细胞，但更重要的是学会「跟细胞集体对话」。</p>
+<p>收尾，Anderson 要他再讲一个医学故事。Levin 给出全场最大的一句话：先天缺陷、退行性疾病、衰老、创伤，甚至癌症，「all boil down to one thing: cells are not building what you would like them to build」（归根到底是一件事：细胞没长成你想要的样子）。如果能改写细胞集体的目标形态，就能让肿瘤正常化、修复先天缺陷、诱导肢体再生，「这些我们在青蛙模型里已经做到了」。下一步是哺乳动物。最后他把话题抬到智能本身：细胞在新环境里能搭出基因组之外的东西，这就是智能，「biology has been intelligently solving problems long before brains came on the scene」（早在大脑登场之前，生物就一直在聪明地解决问题）。</p>
+<h2>冰山下面</h2>
+<p><strong>双头虫：台上说的是确定，论文写的是概率。</strong>对应的是 Durant 等人 2017 年在《生物物理学杂志》（Biophysical Journal）上的论文。「开关」是缝隙连接阻断剂正辛醇（1-octanol），127 μM，泡两到三天。21 天后计数：573 个碎片里约 <strong>25%</strong> 长成双头，<strong>72%</strong> 看起来是正常单头，第二批重复出 24.5% 对 75%。最有意思的是那 72%：这些「正常」虫八周后再切，仍有 <strong>23%</strong> 长出两个头。论文称之为「隐性」（cryptic）表型，记忆被改了，但只在受伤时显形，而且每个碎片独立地掷一次骰子。已经成形的双头虫再切，100% 还是双头（N=100），这一点和台上一致。台上没说的另一半是「写回」：用 SCH-28080 这种让组织超极化的药处理双头虫，只有 <strong>34%</strong> 回到单头（N=102），剩下的作者没有解释。论文也写明软肋：电压染料只看得到最外约 50 微米；涡虫没有基因增强工具，因果链靠药理加成像。</p>
+<p><strong>毕加索蝌蚪：下巴挪回去了，眼睛没有。</strong>Vandenberg、Adams、Levin 2012 年在《发育动力学》（Developmental Dynamics）上的论文，是往一侧胚胎细胞注射一种突变质子泵亚基的 mRNA，造出单侧颅面畸形，再用几何形态测量追踪几个月。每组样本 9 到 19 只。下巴和鳃弓的形状与位置在约 91 到 130 天时和正常组已无显著差异，确实被「纠正」了，中途还矫枉过正过一次。但作者同样写明：眼睛的异常形状「很少改变，即使过了几个月」；耳石缺了就没再长；背侧结构的差异在 131 到 167 天又重新显著。台上那句「大体正常的青蛙脸」，严格说是「大体正常的下巴」。</p>
+<p><strong>肠道上的眼睛：两个实验被讲成了一个。</strong>造眼的实验是 Pai 等人 2012 年发表在《发育》（Development）上的：改变非眼部细胞的膜电位，能诱导出异位眼。数字是：一种处理下约 20% 的蝌蚪出现异位眼组织，<strong>大多只是晶状体或色素上皮</strong>，完整的眼约 7.5%；异位组织多数在头部，也有在肠道、尾部的。这篇论文没有测这些眼能不能看，也没有报告视神经。「它们能看见」来自另一篇：Blackiston 和 Levin 2013 年在《实验生物学杂志》（J. Exp. Biol.）上的研究，眼睛是<strong>手术移植</strong>到尾巴上的胚胎眼原基，不是靠电信号诱导的。在神经伸向脊髓的那组里，31 只中有 6 只（19.2%）学会了用光躲避电击；正常蝌蚪是 40%，无眼蝌蚪 0。结果本身很惊人，但证明的和「电模式触发造眼子程序」不是同一件事。</p>
+<p><strong>xenobot：一个设计，六个样本，纤毛被关掉了。</strong>2020 年 PNAS 那篇论文（Kriegman、Blackiston、Levin、Bongard）的流程是：在计算机里跑 100 轮独立演化，筛出又快又能造的形状，再用青蛙胚胎的皮肤细胞和心肌前体细胞手工雕出来。真正走完「从模拟到现实」检验的只有<strong>一个设计、六个个体</strong>，动力来自心肌收缩；为了让模拟准确，他们特意注射 mRNA 把纤毛<strong>抑制掉了</strong>，因为模拟里没有纤毛。台上那段纤毛划水、走迷宫的视频属于后来自发组装的版本，2021 年才发表。「在电脑里演化的生物」，严格说只演化了<strong>身体形状</strong>。</p>
+<p>四处放在一起，形状一致：实验都是真的，台上把概率说成了确定，把局部说成了整体，把两个实验拼成一个故事。Levin 在论文里搭的更大框架，把形态发生看作细胞集体在「形态空间」里导航的智能，台上只露了一个角。2022 年他把它写成了 TAME（Technological Approach to Mind Everywhere，「心智无处不在」的技术路径），发在《系统神经科学前沿》（Frontiers in Systems Neuroscience）上。</p>
+<h2>后来的命运</h2>
+<div class="fate"><p class="verdict">部分站住 · 截至 2026-12</p><p>「离子通道和膜电位能改写形态结果，有的改写还能持久」这一层有多篇同行评审实验支撑，独立实验室也见到电信号控制器官大小；但「DNA 是硬件、生物电是软件」的二分，以及正常化肿瘤、战胜衰老的许诺，至今仍停在青蛙和培养皿里，关键的涡虫记忆实验本次也没找到外部实验室的复现。</p></div>
+<p><strong>先说站住的部分。</strong>生物电控制形态，并不只是 Levin 实验室的一家之言。2014 年，Matthew Harris 和诺贝尔奖得主 Christiane Nüsslein-Volhard 等人在《公共科学图书馆·遗传学》（PLoS Genetics）上发表研究：斑马鱼一种「长鳍」突变体，病根是一个钾离子通道基因 kcnk5b 的功能增强突变，通道必须真能导通钾离子，鳍才会长大，而且它在鳍本身的间充质里局部起作用。这是独立团队用遗传学给出的证据。</p>
+<p><strong>再看 Levin 自己的后续。</strong>2021 年，纤毛驱动的 xenobot 正式发表。2022 年 1 月，Murugan、Levin、Kaplan 等人在《科学·进展》（Science Advances）上报告：给 115 只成年雌性爪蟾截掉后肢，戴上一个装着五种小分子药物的丝蛋白「BioDome」，只处理 24 小时，后肢在 18 个月里重新长出并恢复部分功能。这兑现了台上「诱导肢体再生」的一部分，但要注意它是药物鸡尾酒，不是直接改写电压。2023 年 11 月，Gumuskaya 等人用成年人气道细胞做出会游的「anthrobot」，放在划伤的神经元层上能促进神经再生，机制未知。</p>
+<p><strong>没兑现的部分。</strong>Levin 和 Kaplan 创办的公司 Morphoceuticals 在做啮齿类肢体再生，本次检索没找到任何人体试验登记。台上「让肿瘤正常化」「战胜衰老」，截至 2026 年底仍是方向，不是结果。</p>
+<p><strong>最尖锐的批评针对的是框架，不是实验。</strong>2024 年 5 月 23 日，理论生物学家 Johannes Jäger 发表长文《Why TAME is lame》。他先让了一步：生物电研究「相当有意思」，「I have no immediate reason to doubt that it is technically and methodologically sound」（我暂时没有理由怀疑它在技术和方法上是可靠的）。然后开火：TAME 把「自我」「智能」当机械术语用，又借日常含义造势；用夸张说法吸引注意，被追问再退回可防守的立场（motte-and-bailey）；「一个场，一个器官」其实重复了「一个基因，一个酶」的还原论。他的原话是「It's bullshit at a very sophisticated level.」（这是非常精致的胡扯。）</p>
+<p>另一个空白是复现：本次检索找到的涡虫双头记忆研究，全部出自 Levin 实验室及其合作者。</p>
+<p>今天的位置大致是：实验可信度没受到实质挑战，「生物电是形态发生的一个真实控制层」被越来越多人接受；但它是不是「那个」软件层，是一场还没分输赢的解释豪赌。</p>
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>复杂性科学 · Waddington 的表观遗传景观</b>：1957 年 Conrad Waddington 把细胞分化画成小球滚下有沟壑的山坡，落进哪条沟就成为哪种细胞。双头和单头像是同一座山上的两条深沟，正辛醇只是把球推过了山脊，所以再切也回不来。不像在哪：Waddington 讲的是单个细胞谱系的命运，景观由基因网络雕出；Levin 说的是整个身体的布局，而且声称沟壑本身刻在电信号里，不在基因里。</li>
+<li><b>心理学 · William Powers 的感知控制论</b>：Powers 主张行为不是对刺激的反应，而是生物在不断调整自己，让感知到的东西逼近内部设定值。毕加索蝌蚪朝正确青蛙脸缩小误差，是同一个结构。不像在哪：Powers 的设定值住在神经系统里，蝌蚪的设定值住在哪，正是这场争论还没答完的问题。</li>
+<li><b>生物进化 · Mary Jane West-Eberhard 的发育可塑性</b>：她主张同一个基因组能做出很不一样的表型，演化常常先有可塑性、后有基因固定。xenobot 是极端演示：野生型青蛙基因组，换个环境就搭出全新的身体。不像在哪：她关心自然选择怎样利用可塑性，xenobot 的形状是人工演化挑出来的。</li>
+<li><b>佛学 · 缘起</b>：佛教说身体与「我」没有自性，是诸缘和合而成。涡虫碎块、离体皮肤细胞的故事很像注脚：「它是什么」取决于细胞此刻和谁连着、处在什么关系里。不像在哪：Levin 给细胞集体加了「目标」和「记忆」，这是一种目的论，正是缘起观要拆掉的那种「有个主宰」的直觉。</li>
+</ul></div>
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Michael Levin 的核心主张：DNA 规定每个细胞有哪些蛋白质零件，更大尺度的形状由细胞间的电信号决定。</li>
+<li>所有细胞都有膜电位，都用离子通道彼此交换电信号，不只是神经细胞会这样做。</li>
+<li>五官被打乱的「毕加索蝌蚪」会把下巴和鳃弓挪回正常位置，但眼睛的畸形几个月都很少改变。</li>
+<li>用正辛醇阻断涡虫的缝隙连接，约四分之一碎片长成双头，且双头虫再切仍是双头。</li>
+<li>看起来正常的「隐性」涡虫再切，仍有约 23% 长出两个头，图样记忆被改写后会藏起来。</li>
+<li>把双头涡虫「写回」单头的药物处理只成功了约三分之一，剩下的原因论文没有解释。</li>
+<li>膜电位诱导的异位眼大多只是晶状体或色素上皮；能「看见」的尾巴眼实验用的是手术移植的眼睛。</li>
+<li>首批 xenobot 只有一个设计走完从模拟到现实的检验，做了六个，纤毛还被特意抑制掉。</li>
+<li>独立团队在斑马鱼身上发现，钾通道基因 kcnk5b 的功能增强突变会让鳍长大，电信号能控制器官大小。</li>
+<li>Waddington 的表观遗传景观可以帮助理解双头与单头：它们像同一座山上的两条沟，被推过山脊就难再回来。</li>
+</ol>
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.ted.com/talks/michael_levin_the_electrical_blueprints_that_orchestrate_life/transcript">TED 官方逐字稿：The electrical blueprints that orchestrate life</a></span><span class="d">本页所有 Levin 与 Anderson 引语的来源。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/">Durant et al. 2017, Biophysical Journal：涡虫再生解剖的长期随机改写</a></span><span class="d">双头涡虫的原始数据：25% 对 72%、隐性表型、34% 写回，以及作者自述的局限。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3428595/">Vandenberg, Adams &amp; Levin 2012, Developmental Dynamics：毕加索蝌蚪</a></span><span class="d">下巴和鳃弓被纠正、眼睛和耳石没有被纠正的形态测量结果。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3243095/">Pai et al. 2012, Development</a> 与 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3587383/">Blackiston &amp; Levin 2013, J. Exp. Biol.</a></span><span class="d">前者是膜电位诱导异位眼的比例，后者是移植尾巴眼的视觉学习实验（31 只中 6 只）。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6994979/">Kriegman et al. 2020, PNAS：设计可重构生物的可扩展流程</a></span><span class="d">首批 xenobot 的设计与构建细节：100 轮演化、一个设计、六个个体、纤毛被抑制。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3894163/">Perathoner et al. 2014, PLoS Genetics</a> 与 <a href="https://www.johannesjaeger.eu/blog/why-tame-is-lame">Jäger 2024，Why TAME is lame</a></span><span class="d">前者是独立团队的斑马鱼鳍电信号证据，后者是对 Levin 理论框架最尖锐的批评。</span></li>
+</ul>
+</div>
+<footer>演讲精读 · 一场演讲，一个想法的来龙去脉 · 写于 2026-12-16</footer>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Michael Levin · "The electrical blueprints that orchestrate life" — cells remember what to build</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="langbar"><a href="levin-electrical-blueprints-talk63.html">中文 →</a></div>
+<header>
+<div class="kicker">TED · 2020</div>
+<h1>Cut off both heads and it grows two again: cells remember what to build, and the memory isn't in the DNA</h1>
+<p class="sub">Michael Levin · "The electrical blueprints that orchestrate life"</p>
+<div class="modebar"><button class="on" id="btn-pop">Short</button><button id="btn-deep">Full</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>On screen, a flatworm with a head at each end. Chris Anderson can't resist: what is life like for a two-headed worm? The good news is a three-dimensional view of the world; the bad news, surely, is pooping through both mouths? Michael Levin answers with a straight face. The worms excrete through a tube in the middle of the body called the pharynx. "They're completely happy, I think."</p>
+<p>Then comes the heaviest experiment of the conversation. Take one of these two-headed worms and cut off both heads, leaving a perfectly normal middle piece whose genome has not been edited at all. By the textbook, it should regrow one head and one tail. Instead, in plain water, it grows two heads again. Cut it again: two heads. His conclusion:</p>
+<blockquote><span class="en">The pattern memory to which these animals will regenerate after damage has been permanently rewritten.</span><cite>— Michael Levin, TED, 2020</cite></blockquote>
+<p>That is the spine of the talk. The usual story says DNA is the software of life. Levin says no: DNA specifies the protein parts each cell has, which makes it the hardware. What decides "head here, tail there, stop when you reach this size" is information that cells trade as voltage, a software layer running on the genetic hardware. Every cell, not just neurons, has a membrane voltage and talks to its neighbors through ion channels, which he calls little transistors. His lab doesn't run current through the worms. It uses drugs to flip the cells' own channels, and that is enough to redraw the map with two heads.</p>
+<p>More demonstrations follow. "Picasso tadpoles" with scrambled faces end up with largely normal frog faces. Open one ion channel in a tadpole's gut and an eye grows there. Frog skin cells, freed from the body, assemble themselves into xenobots that row with their cilia and swim a maze. The grand ambition: birth defects, aging, injury and cancer all come down to "cells are not building what you would like them to build," and if we can read the electrical signals, we can negotiate with cell collectives.</p>
+<p>What the talk leaves out is the odds. In the original paper, only about 25% of drug-treated fragments grew two heads; about 72% looked normal, yet 23% of those normal-looking worms grew two heads when cut again. Writing two-headed worms back to one head worked 34% of the time. The Picasso tadpoles' jaws did move back into place, but their eyes barely changed. And the line "they can see out of these eyes" rests on a different experiment, using eyes surgically transplanted to the tail rather than grown by bioelectric signals, in which 6 of 31 animals learned.</p>
+<p>What happened next? The phenomenon has largely held up: ion channels and membrane voltage can change the shape and size of organs, and an independent lab has seen it in zebrafish fins. In 2022 Levin and colleagues got adult frogs to regrow a hind leg over 18 months after a 24-hour treatment, though with a five-drug cocktail, not a voltage edit. But the big frame, DNA as hardware and bioelectricity as software, along with the promises to normalize tumors and defeat aging, had not left the frog and the dish by the end of 2026. The critic Johannes Jäger says he has no reason to doubt the experiments; what he rejects is the edifice of "cellular intelligence" Levin builds on top of them. Verdict: <strong>partly held up</strong>.</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>Talk</b> The electrical blueprints that orchestrate life · <b>Venue</b> TED conversation with Chris Anderson, recorded 2020-05-18 · <b>Length</b> ~19 min · <b>Text</b> <a href="https://www.ted.com/talks/michael_levin_the_electrical_blueprints_that_orchestrate_life/transcript">official TED transcript</a></div>
+<h2>The moment</h2>
+<p>A two-headed flatworm crawls across the screen. Chris Anderson asks what everyone is thinking:</p>
+<blockquote><span class="en">The good news is you have this amazing three-dimensional view of the world, but the bad news is you have to poop through both of your mouths?</span><cite>— Chris Anderson, TED, 2020</cite></blockquote>
+<p>Levin doesn't crack. Planarians excrete through the pharynx in the middle of the body; two-headed worms are perfectly viable, though the heads don't cooperate well and they eat poorly. Then he tosses off an aside: these worms are basically immortal.</p>
+<p>The joke matters because of the experiment just before it. This worm's genome is identical to the wild type, and with both heads cut off it grows two heads again in plain water. <strong>Whatever tells it how many heads to have does not seem to live in its DNA.</strong> The whole conversation rests on that point.</p>
+<h2>The speaker, and the year</h2>
+<p>Michael Levin is a biologist at Tufts University who took his undergraduate degrees in computer science and biology, and he talks about cells in the language of hardware, software and subroutines. In the 1990s, as a genetics PhD student at Harvard, he worked on how embryos tell left from right. Over the next two decades he turned a niche question into his signature: what are the electrical signals between cells actually doing?</p>
+<p>The talk was recorded on May 18, 2020, as a conversation with Anderson as interviewer, illustrated with lab footage, and released in March 2021. The timing was striking: four months earlier, in January 2020, Levin and Josh Bongard's lab at the University of Vermont had published the first xenobots in PNAS, and "living robots" had made headlines worldwide. Anderson plays proxy for a lay audience throughout: "this is pretty radical," "Is that the right way to think about it?"</p>
+<p>Bioelectricity itself is not new. Researchers measured steady ion currents in wounds and embryos decades ago, but the topic stayed on the fringe while mainstream developmental biology followed genes and chemical signaling molecules. Levin's difference is to use molecular tools to switch specific ion channels on and off, watch how anatomy responds, and then describe the results as a language that can be programmed.</p>
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>Membrane voltage (Vmem)</b>: the voltage difference across a cell's membrane. Neurons fire with it, but every cell has one.</li>
+<li><b>Ion channel</b>: a protein pore that lets ions such as sodium, potassium or protons cross the membrane. Levin calls them little transistors.</li>
+<li><b>Gap junction</b>: a direct channel between neighboring cells that lets electrical signals and small molecules pass.</li>
+<li><b>Planarian</b>: a flatworm that can regrow a complete animal from small fragments.</li>
+<li><b>Morphogenesis</b>: the process by which a mass of cells develops shape and organs.</li>
+<li><b>Xenobot</b>: a sub-millimeter body built from cells of the African clawed frog embryo (Xenopus), hence the name.</li>
+</ul></div>
+<h2>The talk, in full</h2>
+<p>Anderson sets up the target at once: most of us think DNA is the software that builds the hardware of the body. Levin's first move is to flip the metaphor. DNA tells each cell which proteins to have; it specifies <strong>the hardware of each cell</strong>. So who is in charge of shape at larger scales?</p>
+<p>His first piece of evidence is the tadpole turning into a frog. During metamorphosis the whole face rearranges: eyes, nostrils and jaws all move. The old view was a hardwired set of movements. But his lab made "Picasso frogs," tadpoles with jaws off to the side and eyes up top, and "these tadpoles make largely normal frog faces." His reading:</p>
+<blockquote><span class="en">this system, like many living systems, is not a hardwired set of movements, but actually works to reduce the error between what's going on now and what it knows is a correct frog face configuration.</span><cite>— Michael Levin, TED, 2020</cite></blockquote>
+<p>Flexible responses to new circumstances, he says, are what we would call intelligence in other contexts.</p>
+<p>Second step: what carries the information? His answer is non-neural bioelectricity. All cells communicate with electrical signals. He shows time-lapse footage of an early frog embryo with colors marking each cell's voltage, and says the cells are working out who will be head and who will be tail. Anderson catches the idea with his own memory of early computing: once you had to write machine code; then came programming languages. Has biology been stuck writing machine code? Exactly right, Levin says. In the 1940s, to make a computer do something new you had to rewire it; the revolution came from realizing that if the hardware is good enough you can give it inputs instead, "and I'm going to tell you that biological hardware is absolutely good enough."</p>
+<p>The third step, the high point, is the planarian. Cut one into more than 200 pieces and each piece rebuilds a complete worm. In a middle fragment there is a head-to-tail voltage gradient that tells the piece how many heads and tails to make. He stresses the key qualifier, "we don't apply electricity": the lab uses drugs to switch the ion channels every cell already has, pushing the circuit into a state that says "two heads" or "no heads." Then the "completely crazy experiment": cut both heads off a two-headed worm, leaving a normal middle piece with an unedited genome, and put it in plain water. Again and again it regrows two heads, and the lab can write it back to one head without touching the genome. For Levin this meets the definition of memory: stable over the long term, and rewritable.</p>
+<p>After the joke about two mouths, Levin turns to medicine. Planarians have no age limit, because regeneration means not only growing new cells but knowing when to stop; master that control and "you could defeat aging as well as traumatic injury." To show this isn't a flatworm trick, he shows a tadpole with an eye on its gut: open one specific ion channel, impose an eye-building electrical state on some gut cells, and they build an eye with optic nerve, lens and retina. "They can see, by the way, out of these eyes." We don't know how to assemble an eye from the bottom up, he argues, and we don't need to; the body knows how, if we can find the electrical patterns that trigger its eye-building subroutine.</p>
+<p>The fourth step is xenobots, which he presents as a strange prediction: if cells really are willing to build toward a map, what will genetically unaltered frog cells build once they are freed from the body? The answer is a brand-new little body. Cilia that normally move mucus across frog skin get used to row through water, so the creatures move, run a maze, and sometimes turn around on their own partway through.</p>
+<blockquote><span class="en">Keep in mind, this is just skin. There is no nervous system. There is no brain. This is just skin.</span><cite>— Michael Levin, TED, 2020</cite></blockquote>
+<p>He describes the collaboration with Bongard's lab: shapes evolved in a computer, then built in the lab, which makes this, he says, the only organism he knows of whose evolution took place inside a computer rather than in the biosphere. Applications could include cleaning up toxins or collecting cancer cells, but what matters more to him is learning to communicate with cell collectives.</p>
+<p>To close, Anderson asks for one more medical story. Levin delivers the biggest line of the conversation: birth defects, degenerative disease, aging, traumatic injury, even cancer, "all boil down to one thing: cells are not building what you would like them to build." If we can rewrite target morphologies, we could normalize tumors, repair birth defects and induce regeneration of limbs, "things we have already done in frog models." Mammals are next. Finally he lifts the subject to intelligence itself: cells in new environments build things beyond what their genome tells them, and "biology has been intelligently solving problems long before brains came on the scene."</p>
+<h2>Below the iceberg</h2>
+<p><strong>Two-headed worms: certainty on stage, probability in the paper.</strong> The source is Durant and colleagues, 2017, in the <em>Biophysical Journal</em>. The "switch" was the gap-junction blocker 1-octanol at 127 μM for two to three days. At day 21, of 573 fragments about <strong>25%</strong> had two heads and <strong>72%</strong> looked like normal one-headed worms; a second batch gave 24.5% to 75%. The interesting part is the 72%. Cut again eight weeks later, <strong>23%</strong> of these "normal" worms grew two heads. The paper calls this a cryptic phenotype: the memory has been altered but only shows itself after injury, and each fragment rolls its own dice. Established two-headed worms recut in water stayed 100% two-headed (N=100), which matches the talk. The other half the talk skips is the write-back: treating two-headed worms with SCH-28080, a drug that hyperpolarizes tissue, returned only <strong>34%</strong> to one head (N=102), and the authors don't account for the rest. The paper also states its weak points: the voltage dye sees only the outer ~50 micrometers, and planarians lack genetic gain-of-function tools, so the causal chain rests on pharmacology plus imaging.</p>
+<p><strong>Picasso tadpoles: the jaws moved back, the eyes didn't.</strong> Vandenberg, Adams and Levin, 2012, <em>Developmental Dynamics</em>, injected mRNA for a mutant proton-pump subunit into cells on one side of the embryo to cause one-sided facial defects, then tracked the animals for months with geometric morphometrics. Groups held 9 to 19 tadpoles. By roughly days 91 to 130 the shape and position of jaws and branchial arches no longer differed significantly from controls; they really were corrected, after overshooting once along the way. But the authors also report that abnormal eye shapes "rarely" changed "even over months," missing otoliths never regrew, and dorsal differences became significant again at days 131 to 167. "Largely normal frog faces" is, strictly, largely normal jaws.</p>
+<p><strong>The eye on the gut: two experiments told as one.</strong> The eye induction is Pai and colleagues, 2012, in <em>Development</em>: changing the membrane voltage of non-eye cells can induce ectopic eyes. In one treatment about 20% of tadpoles showed ectopic eye tissue, <strong>mostly lens or pigmented epithelium alone</strong>; complete eyes appeared in about 7.5%. Most ectopic tissue was in the head, some on the gut or tail. That paper did not test whether the eyes could see, and did not report optic nerves. "They can see" comes from Blackiston and Levin, 2013, <em>Journal of Experimental Biology</em>, in which embryonic eye primordia were <strong>surgically transplanted</strong> to the tail, not induced bioelectrically. Among animals whose eye's nerves grew toward the spinal cord, 6 of 31 (19.2%) learned to use light to avoid a shock; normal tadpoles managed 40%, eyeless ones 0. A striking result, but not proof that an electrical pattern triggers an eye-building subroutine.</p>
+<p><strong>Xenobots: one design, six specimens, cilia switched off.</strong> The January 2020 PNAS paper (Kriegman, Blackiston, Levin, Bongard) ran 100 independent evolutionary trials in silico, filtered for fast and buildable shapes, and hand-sculpted them from frog embryo skin cells and heart-muscle precursors. Only <strong>one design, built as six individuals</strong>, went through the full simulation-to-reality test, powered by heart-muscle contractions. To keep the simulation accurate the team <strong>suppressed the cilia</strong> by injecting mRNA, because cilia weren't in the model. The cilia-rowing, maze-swimming footage on stage belongs to a later self-assembled version, published in 2021. "Evolved inside a computer" means, strictly, that the <strong>body shape</strong> was evolved there.</p>
+<p>Put the four side by side and the pattern is consistent: every experiment is real, and the stage version turns probabilities into certainties, parts into wholes, and two experiments into one story. The larger framework Levin builds in his papers, which treats morphogenesis as cell collectives navigating "morphospace" intelligently, shows only one corner on stage. In 2022 he set it out as TAME (Technological Approach to Mind Everywhere) in <em>Frontiers in Systems Neuroscience</em>.</p>
+<h2>What happened next</h2>
+<div class="fate"><p class="verdict">PARTLY HELD UP · AS OF 2026-12</p><p>That ion channels and membrane voltage can rewrite anatomical outcomes, sometimes durably, rests on multiple peer-reviewed experiments, and an independent lab has seen electrical signaling set organ size. But the split of DNA as hardware and bioelectricity as software, and the promises to normalize tumors and defeat aging, remain in frogs and dishes, and this review found no outside lab reproducing the key planarian memory experiment.</p></div>
+<p><strong>What held up.</strong> Bioelectric control of form is not just one lab's claim. In 2014 Matthew Harris, the Nobel laureate Christiane Nüsslein-Volhard and colleagues reported in <em>PLoS Genetics</em> that a long-finned zebrafish mutant is caused by a gain-of-function mutation in a potassium channel gene, kcnk5b. The channel has to actually conduct potassium for the fins to overgrow, and it acts locally in the fin's own mesenchyme. That is independent evidence, from genetics rather than drugs.</p>
+<p><strong>Levin's own follow-ups.</strong> Cilia-driven xenobots were published in 2021. In January 2022, Murugan, Levin, Kaplan and colleagues reported in <em>Science Advances</em> that 115 adult female clawed frogs had a hind limb amputated and wore a silk "BioDome" loaded with five small-molecule drugs for just 24 hours; over 18 months the limbs regrew and partly regained function. That delivers part of the on-stage promise to induce limb regeneration, but note it was a drug cocktail, not a direct voltage rewrite. In November 2023, Gumuskaya and colleagues built swimming "anthrobots" from adult human airway cells that encouraged neurons to regrow across a scratch; the mechanism is unknown.</p>
+<p><strong>What didn't arrive.</strong> Morphoceuticals, the company Levin and Kaplan founded, is working on rodent limb regeneration; this review found no registered human trial. Normalizing tumors and defeating aging remain directions, not results, as of late 2026.</p>
+<p><strong>The sharpest criticism targets the framework, not the experiments.</strong> On May 23, 2024, the theoretical biologist Johannes Jäger published a long essay, "Why TAME is lame." He gives ground first: the bioelectric work is "actually quite interesting," and "I have no immediate reason to doubt that it is technically and methodologically sound." Then he opens fire. TAME uses "self" and "intelligence" as mechanistic terms while borrowing their everyday meaning for persuasion; it makes outrageous claims for attention and retreats to defensible ones under pressure (a motte-and-bailey); and "one field, one organ" repeats the reductionism of "one gene, one enzyme." In his words: "It's bullshit at a very sophisticated level."</p>
+<p>Another gap is replication: every planarian two-headed memory study this review found came from Levin's lab and its collaborators.</p>
+<p>Where things stand: the experiments' credibility has not been seriously challenged, and "bioelectricity is a real control layer in morphogenesis" is gaining acceptance. Whether it is <em>the</em> software layer is an explanatory bet that has been neither won nor lost.</p>
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Complexity science · Waddington's epigenetic landscape</b>: In 1957 Conrad Waddington drew cell differentiation as a ball rolling down a grooved hillside, its fate set by the valley it falls into. One head and two heads look like two deep valleys on the same hill; octanol just pushes the ball over a ridge, so recutting doesn't bring it back. The difference: Waddington described the fate of single cell lineages, with valleys carved by gene networks; Levin talks about a whole body plan and claims the valleys are written in electrical signals, not genes.</li>
+<li><b>Psychology · William Powers's perceptual control theory</b>: Powers argued that behavior is not a response to stimuli but an organism adjusting itself so that what it perceives matches an internal reference. Picasso tadpoles reducing the error toward a correct frog face share that structure. The difference: Powers's reference values live in a nervous system; where the tadpole's live is exactly what remains unsettled.</li>
+<li><b>Evolution · Mary Jane West-Eberhard's developmental plasticity</b>: She argued that one genome can produce very different phenotypes, and that evolution often runs plasticity first, genetic fixation later. Xenobots are an extreme demonstration: a wild-type frog genome builds a whole new body in a new setting. The difference: she cared about how natural selection exploits plasticity, while xenobot shapes were picked by artificial evolution.</li>
+<li><b>Buddhism · dependent origination</b>: Buddhist thought holds that a body or self has no intrinsic nature and arises from conditions coming together. Planarian fragments and freed skin cells read like footnotes: what the thing is depends on which cells it is connected to right now. The difference: Levin gives cell collectives "goals" and "memories," a teleology of exactly the kind dependent origination sets out to dissolve.</li>
+</ul></div>
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Michael Levin's core claim: DNA specifies each cell's protein parts, while larger-scale shape is set by electrical signals between cells.</li>
+<li>All cells, not just neurons, have a membrane voltage and exchange electrical signals with their neighbors through ion channels.</li>
+<li>"Picasso tadpoles" with scrambled faces move their jaws and branchial arches back to normal, but their eye malformations barely change over months.</li>
+<li>Blocking planarian gap junctions with octanol turns about a quarter of fragments two-headed, and two-headed worms stay two-headed when recut.</li>
+<li>About 23% of normal-looking "cryptic" planarians grow two heads when recut, so a rewritten pattern memory can stay hidden.</li>
+<li>Drug treatment to write two-headed planarians back to one head worked for about a third, and the paper does not explain the rest.</li>
+<li>Voltage-induced ectopic eyes were mostly lens or pigment alone; the tail eyes that "see" were surgically transplanted.</li>
+<li>Only one design of the first xenobots passed the simulation-to-reality test, built as six individuals with their cilia suppressed.</li>
+<li>An independent team found that a gain-of-function mutation in the zebrafish potassium channel gene kcnk5b makes fins overgrow.</li>
+<li>Waddington's epigenetic landscape helps picture one head versus two: two valleys on one hill, hard to leave once pushed over the ridge.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.ted.com/talks/michael_levin_the_electrical_blueprints_that_orchestrate_life/transcript">Official TED transcript: The electrical blueprints that orchestrate life</a></span><span class="d">Source of every Levin and Anderson quotation on this page.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5443973/">Durant et al. 2017, Biophysical Journal: long-term, stochastic editing of regenerative anatomy</a></span><span class="d">The raw two-headed planarian data: 25% vs 72%, the cryptic phenotype, the 34% write-back, and the authors' stated limits.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3428595/">Vandenberg, Adams &amp; Levin 2012, Developmental Dynamics: the Picasso tadpoles</a></span><span class="d">Morphometrics showing corrected jaws and arches, uncorrected eyes and otoliths.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3243095/">Pai et al. 2012, Development</a> and <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3587383/">Blackiston &amp; Levin 2013, J. Exp. Biol.</a></span><span class="d">The first gives rates of voltage-induced ectopic eyes; the second is the transplanted tail-eye learning experiment (6 of 31).</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6994979/">Kriegman et al. 2020, PNAS: a scalable pipeline for designing reconfigurable organisms</a></span><span class="d">How the first xenobots were designed and built: 100 evolutionary runs, one design, six individuals, cilia suppressed.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3894163/">Perathoner et al. 2014, PLoS Genetics</a> and <a href="https://www.johannesjaeger.eu/blog/why-tame-is-lame">Jäger 2024, "Why TAME is lame"</a></span><span class="d">Independent zebrafish evidence for bioelectric size control, and the sharpest critique of Levin's theoretical framework.</span></li>
+</ul>
+</div>
+<footer>Talk Deep-Read · one talk, the full life of one idea · written 2026-12-16</footer>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>
