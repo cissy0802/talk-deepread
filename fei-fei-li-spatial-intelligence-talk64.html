@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>李飞飞 ·《With spatial intelligence, AI will understand the real world》— 看见不够，要能动手</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="fei-fei-li-spatial-intelligence-talk64.en.html">English →</a></div>
+<header>
+<div class="kicker">TED · 2024</div>
+<h1>五亿年前没有眼睛的海：看见不够，AI 得学会动手</h1>
+<p class="sub">Fei-Fei Li（李飞飞）·《With spatial intelligence, AI will understand the real world》</p>
+<div class="modebar"><button class="on" id="btn-pop">精华版</button><button id="btn-deep">完整版</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>李飞飞（Fei-Fei Li）上台的第一句话是：「Let me show you something. To be precise, I'm going to show you nothing.」（给大家看样东西。准确地说，我要给你们看的是：什么都没有。）身后的屏幕一片漆黑。这是 5.4 亿年前的海洋，阳光照得进去，海底热泉边挤满了生命，可是没有一只眼睛。</p>
+<blockquote><span class="en">It wasn't dark due to a lack of light. It was dark because of a lack of sight.</span><span class="zh">黑，不是因为没有光，是因为没有「看」。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>然后第一批能看的动物出现了，她说是三叶虫；视觉据认为点燃了寒武纪大爆发，神经系统跟着长出来，看变成理解，理解变成行动，智能由此而来。这段五亿年的开场，是给下面那句话铺路的：AI 现在走到了同一个门口。</p>
+<p>九年前她站在同一个舞台上，讲的是 ImageNet，那个让计算机学会「认图」的大数据集。九年后，机器不但能给照片配说明，还能反过来按一句话生成视频。可她说这还不够：</p>
+<blockquote><span class="en">Simply seeing is not enough. Seeing is for doing and learning.</span><span class="zh">光是看见还不够。看，是为了做，为了学。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>她放出一张照片，一只玻璃杯、一张桌子、一只猫，请想「做点什么」的人举手。台下笑了。她说，就在那一瞬间，你的大脑已经算好了杯子的形状、它在三维空间里的位置、它和桌子和猫的关系，并且预测了接下来会发生什么。这种把知觉和行动连起来的能力，她叫它空间智能（spatial intelligence）。她要的 AI 不只会看、会说，还要会做：「We want AI that can do.」</p>
+<p>后半场是一串实验室原型：一张图生成可以走进去的三维空间，在模拟环境里教机器人做家务的 BEHAVIOR 项目，听口头指令做三明治的机械臂，以及一个戴着脑电帽、只用脑电信号指挥机械臂做寿喜烧的人。她的结论：这场「数字寒武纪大爆发」要等计算机和机器人拥有空间智能，才会真正兑现。</p>
+<p>台上没说的有几处。三叶虫不是第一批能感光的生物，它们的化石出现在寒武纪开始约 1800 万年之后；「视觉点燃大爆发」是动物学家 Andrew Parker 2003 年提出的一个假说，至今有争议。做寿喜烧的演示来自她实验室的 NOIR 论文：受试者是三位健康人，没有瘫痪病人；寿喜烧由其中一人完成，用了 43 分钟，机器人执行的是从预先编好的技能库里挑出的十几步动作，大脑只负责在屏幕上选「抓哪个、做哪一步」，而选步骤的解码准确率只有 42%。</p>
+<p>后来呢？演讲五个月后，她公开了创业公司 World Labs，2026 年 2 月又拿到 10 亿美元，Yann LeCun 也离开 Meta 去做「世界模型」。诊断这一半被测量出来了：她参与的 VSI-Bench 和独立团队的测试都发现，最好的多模态模型在距离、方向、大小上的判断仍远不如人。可另一半，「有了空间智能才有数字寒武纪」，还只是一个押注：World Labs 自己在 2026 年 6 月承认，机器人演示几乎都还困在受控的实验室里。判词：<strong>仍悬而未决</strong>。</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>演讲</b> With spatial intelligence, AI will understand the real world · <b>场合</b> TED2024，温哥华，录于 2024-04-16 · <b>时长</b> 约 15 分钟 · <b>全文</b> <a href="https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript">TED 官方逐字稿</a></div>
+<h2>那一刻</h2>
+<p>屏幕是黑的。不是投影坏了，是她故意的。</p>
+<blockquote><span class="en">Let me show you something. To be precise, I'm going to show you nothing.</span><span class="zh">给大家看样东西。准确地说，我要给你们看的是：什么都没有。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>这是 5.4 亿年前的世界：阳光照进海面下 1000 米，热泉边满是生命，却「没有视网膜，没有角膜，没有晶状体」。接着是全场最好的一句：</p>
+<blockquote><span class="en">It wasn't dark due to a lack of light. It was dark because of a lack of sight.</span><span class="zh">黑，不是因为没有光，是因为没有「看」。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>一个做计算机视觉的人，用一块黑屏开场，先花一分钟讲眼睛的起源。这一分钟定下了整场的赌注：<strong>AI 正站在动物第一次睁眼的那个位置上。</strong></p>
+<h2>讲的人，和那一年</h2>
+<p>李飞飞 1976 年生于北京，在成都长大，十几岁移民美国新泽西；在普林斯顿读物理时，她一边上课一边和父母经营一家干洗店，这写进了她 2023 年的回忆录《The Worlds I See》。后来她成了斯坦福计算机系教授、斯坦福以人为本人工智能研究院（HAI）的联合主任，被媒体叫作「AI 教母」。</p>
+<p>她最出名的工作是 ImageNet，一个众包人工标注的巨型图片库；2012 年一个深度神经网络在它的年度挑战赛上把错误率大幅压低，常被当作这一轮深度学习浪潮的起点。2015 年她第一次登上 TED 讲这件事，题目是「我们怎样教计算机看懂图片」。</p>
+<p>2024 年 4 月再上台时，ChatGPT 出来一年多，OpenAI 两个月前刚发布视频模型 Sora，全行业都在谈「语言」和「生成」。她讲的却是机器能不能在三维空间里理解并动手。五个月后，她公开了创业公司 World Labs，首轮融资 2.3 亿美元，联合创始人里有 NeRF（一种从照片重建三维场景的方法）的发明者 Ben Mildenhall。回头看，这场演讲是那家公司的公开论纲。</p>
+<h2>术语表 · Glossary</h2>
+<div class="glossary"><ul>
+<li><b>扩散模型（diffusion model）</b>：从一团噪声一步步「去噪」，生成图片或视频的模型，Sora 这类视频生成用的就是它。</li>
+<li><b>空间智能（spatial intelligence）</b>：李飞飞的用语，指感知三维空间、在里面推理并据此行动的能力。</li>
+<li><b>脑电图（EEG）</b>：在头皮上贴电极记录脑电活动的方法，不用开颅。</li>
+<li><b>世界模型（world model）</b>：能在内部表示一个世界、预测「做了某个动作之后会怎样」的模型。</li>
+</ul></div>
+<h2>这场演讲，讲透</h2>
+<p>她从黑暗讲起。5.4 亿年前，第一批能感知光的生物出现了，她说是三叶虫，它们「第一个发现除了自己之外还有别的东西」。她接着说，看的能力「被认为」开启了寒武纪大爆发，大批动物物种在那段时间涌进化石记录。一开始只是被动地「让光进来」，很快变得主动：神经系统开始进化。她用四个短句收束这五亿年：</p>
+<blockquote><span class="en">Sight turning to insight. Seeing became understanding. Understanding led to actions. And all these gave rise to intelligence.</span><span class="zh">看见变成洞见。看变成理解。理解带来行动。这一切催生了智能。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>然后跳到机器。九年前她在这个舞台上做过一份计算机视觉的「早期进展报告」，那时三股力量第一次汇合：神经网络算法、叫 GPU 的专用硬件，以及大数据，「比如我的实验室花了好几年整理的 1500 万张图片，叫 ImageNet」。她放出 ImageNet 挑战赛逐年进步的曲线，接着是学生们做的物体分割、物体之间动态关系的预测。</p>
+<p>上一次她展示过第一个用自然语言描述照片的算法，合作者是她当年的学生 Andrej Karpathy。她当时得寸进尺，问能不能反过来，从句子生成图片，Karpathy 回答「Ha ha, that's impossible.」（哈哈，不可能。）如今不可能变成了可能：扩散模型能把一句话变成照片和视频。她的学生和合作者比 OpenAI 的 Sora 早几个月做出了视频模型 W.A.L.T。屏幕上一只猫钻进浪里，出来身上一点不湿。「What a cat-astrophe.」（真是一场「猫」难。）全场笑了。</p>
+<p>转折在这里。她说自己多年来一直在讲「拍下一张照片不等于看见和理解」，今天要再加一句：</p>
+<blockquote><span class="en">Simply seeing is not enough. Seeing is for doing and learning.</span><span class="zh">光是看见还不够。看，是为了做，为了学。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>我们在三维的空间和时间里作用于世界，从中学会看得更好、做得更好；驱动这个「看与做」良性循环的，就是空间智能。为了让观众体会，她放出一张照片：一只玻璃杯、一张桌子、一只猫。「Raise your hand if you feel like you want to do something.」（如果你想做点什么，请举手。）台下笑了，显然很多人想伸手。她解释说，就在那不到一秒里，你的大脑看了杯子的几何形状、它在三维空间里的位置、它和桌子和猫的关系，并且预测了接下来会发生什么。</p>
+<blockquote><span class="en">The urge to act is innate to all beings with spatial intelligence, which links perception with action.</span><span class="zh">想要行动的冲动，是所有拥有空间智能的生物与生俱来的；空间智能把知觉和行动连在了一起。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>所以，要让 AI 超出今天的能力，光会看会说不够，「We want AI that can do.」（我们要的是会做事的 AI。）</p>
+<p>接下来是证据，都是原型。眼睛把光投成视网膜上的二维图像，大脑再翻译成三维，大自然为此花了几百万年。如今 Google 的研究者能把一堆照片变成三维空间，她的学生能从一张图生成三维形状，密歇根大学的团队把一句话变成三维房间，斯坦福的同事从一张图生成无穷多个可以「走进去」的空间。她把这些叫作「最初的萌芽」，然后说了全场最宏大的一句：</p>
+<blockquote><span class="en">What nature did to us implicitly in our individual minds, spatial intelligence technology can hope to do for our collective consciousness.</span><span class="zh">大自然在我们每个人的头脑里默默做成的事，空间智能技术有望为我们的集体意识做成。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>然后是机器人。十年前 ImageNet 用几百万张高质量照片教计算机看；「今天，我们对行为和动作做同样的事，教计算机和机器人怎样在三维世界里行动」。这回收集的不是静态图片，而是三维模拟环境，让机器人在里面无穷无尽地练习，项目叫 BEHAVIOR。她还展示了靠大语言模型听懂口头指令的机械臂：拉抽屉、拔手机，用面包生菜番茄做三明治。「Typically I would like a little more for my sandwich, but this is a good start.」（我一般会想要料多一点，不过这是个好开头。）</p>
+<p>落地的例子是医疗：她的实验室和斯坦福医学院试点用传感器发现没洗手就进病房的医护、提醒病人跌倒风险，这是「环境智能」（ambient intelligence），多了几双眼睛；可病人和医护还需要「多几双手」。最后一个演示：「Or imagine patients with severe paralysis controlling robots with their thoughts.」（或者想象一下，严重瘫痪的病人用意念控制机器人。）视频里，一只机械臂在做日式寿喜烧，控制它的只有一顶非侵入式脑电帽采到的脑电信号。全场鼓掌。</p>
+<p>她回到开头的海洋：五亿年前视觉的出现把黑暗的世界翻了过来，开启了动物世界的智能进化；过去十年 AI 的进展同样惊人，但是：</p>
+<blockquote><span class="en">But I believe the full potential of this digital Cambrian explosion won't be fully realized until we power our computers and robots with spatial intelligence, just like what nature did to all of us.</span><span class="zh">但我相信，这场数字寒武纪大爆发的全部潜力，要等到我们像大自然对我们那样，让计算机和机器人拥有空间智能，才会真正实现。</span><cite>— Fei-Fei Li，TED2024</cite></blockquote>
+<p>结尾她把话收回到人：始终把人放在中心，机器人就不只是工具，而是值得信任的伙伴。整场十五分钟没有一句批评别的路线；大语言模型是作为机械臂的帮手上台的。</p>
+<h2>冰山下面</h2>
+<h3>开场那五亿年，比台上说的松</h3>
+<p>她说三叶虫是「the first organisms that could sense light」（第一批能感光的生物）。这句不对：单细胞的衣藻就有感光的眼点，三叶虫只是化石里最早留下复杂复眼的动物之一。时间也对不上：寒武纪始于约 5.39 亿年前，而 2022 年《Communications Biology》上的一篇<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9636250/">三叶虫早期演化综述</a>写道，三叶虫在约 5.21 亿年前「突然出现」在化石记录里，寒武纪最早那一段带壳动物化石很多，却一只三叶虫也没有：大爆发开场的前约 1800 万年，三叶虫还不在场。</p>
+<p>「看见点燃了寒武纪大爆发」也不是定论。这个说法来自澳大利亚动物学家 Andrew Parker 2003 年的书《In the Blink of an Eye》，即「光开关假说」（Light Switch hypothesis）：眼睛出现，捕食变成军备竞赛，形态于是爆发。李飞飞台上说「is thought to」（据认为），没有点名 Parker。这本书出版后评价不一，有书评专门指出三叶虫出现得太晚（我们只读到书评摘录，未读全文）。作为一个比喻，它好用；作为台上那种笃定的史实，它不够硬。</p>
+<h3>寿喜烧那一幕，论文里是什么样</h3>
+<p>这段演示来自她实验室 2023 年在机器人学习会议 CoRL 发表的 <a href="https://arxiv.org/abs/2311.01454">NOIR</a>（Neural Signal Operated Intelligent Robots）。论文写得很清楚：受试者是<strong>三位健康人</strong>（两男一女），15 项机械臂任务三人都做了，寿喜烧只由其中一人完成。全部 20 项家务平均要 1.83 次尝试才成功一次，平均用时 20.29 分钟；寿喜烧一次成功，用时 43.45 分钟，平均执行 13 个基本动作。</p>
+<p>机器人也不是「读懂了你想做寿喜烧」。屏幕上每个物体以不同频率闪烁，你盯住哪个，脑电就暴露你选了哪个（准确率 81.2%）；再靠想象手脚运动，从预先编好的技能库里选「抓、放、倒」之类的动作（四选一的准确率约 42.2%）。八成时间花在人做决定和解码上；靠咬紧牙关确认或打断动作的安全机制，保证了没有一次失败来自解码错误。台上那句「严重瘫痪的病人」，是这项技术想服务的人，不是实验里的人。</p>
+<h3>「行为的 ImageNet」，作者自己说还做不到</h3>
+<p>BEHAVIOR 的完整版本 <a href="https://arxiv.org/abs/2403.09227">BEHAVIOR-1K</a> 有 1000 种日常活动、50 个场景、九千多种标注了物理和语义属性的物体，活动清单来自一项「你希望机器人替你干什么」的大规模问卷。但同一篇摘要写着：这些长时程、需要复杂操作的任务，「对最先进的机器人学习方法仍是挑战」。ImageNet 当年很快被刷出高分；BEHAVIOR 在 2024 年还是一张多数题目没人答得上来的考卷。</p>
+<h3>「黑暗中的文字匠」不在这场演讲里</h3>
+<p>流传最广的「wordsmiths in the dark」（黑暗中的文字匠）出自她 2025 年 11 月 10 日的长文《From Words to Worlds》，比演讲晚一年半。那篇才是完整论证：大语言模型「eloquent but inexperienced, knowledgeable but ungrounded」（能言善辩却没有经验，知识渊博却没有根基）；三维世界的信号「远比语言这种一维、序列的信号复杂」，训练数据也比整理文本难得多；合格的世界模型要同时是生成式的、多模态的、可交互的（给一个动作，输出下一个状态）。文章也承认，「AI 的空间能力离人类水平还很远」。</p>
+<h2>后来的命运</h2>
+<div class="fate"><p class="verdict">仍悬而未决 · 截至 2026-12</p><p>诊断那一半被测量证实了：今天的多模态模型在三维空间推理上确实远不如人。但核心预言，「有了空间智能，数字寒武纪才会兑现」，还没有被检验，连她自己的公司也说统一的世界模型还要好几年。</p></div>
+<p><strong>诊断：空间推理是短板，被量出来了。</strong>演讲之前，2023 年 10 月，Amita Kamath、Jack Hessel 和 Kai-Wei Chang 就<a href="https://arxiv.org/abs/2310.19785">测过 18 个视觉-语言模型</a>对「上下左右」的理解，全都很差，其中一个准确率 56%，人类是 99%。2024 年 12 月，李飞飞和纽约大学谢赛宁等人发布 <a href="https://arxiv.org/abs/2412.14171">VSI-Bench</a>，用室内视频出了五千多道距离、大小、方位题：多模态大模型「有竞争力，但不及人类」，空间推理是主要瓶颈，思维链不起作用，让模型先画一张「认知地图」反而能改善距离判断。注意这项研究的作者里有她本人。</p>
+<p><strong>反证：模型并非全在「黑暗」里。</strong>MIT 的 Wes Gurnee 和 Max Tegmark 2023 年发现，<a href="https://arxiv.org/abs/2310.02207">Llama-2 内部有对地理位置和历史时间的线性表示</a>，能读出城市的经纬度，还找到了编码坐标的「空间神经元」，据此说语言模型可能有世界模型的「基本成分」。不过地图上的坐标不是桌上一只杯子的几何，两者还接不上。</p>
+<p><strong>机器人那一半：独立的怀疑。</strong>2025 年 9 月，机器人学家 Rodney Brooks（iRobot 创始人之一、MIT 前教授）发表长文《Why Today's Humanoids Won't Learn Dexterity》。他批评的是 Tesla、Figure 这类人形机器人公司，不是李飞飞，但打的正是「看→做」这一环：人的灵巧「依赖丰富的触觉」，而只收集视觉数据「alone can't possibly be enough」（单靠它不可能够）。按他的说法，看懂三维离会动手，还隔着一整套台上没提的感官。</p>
+<p><strong>钱和方向：押注的人多了。</strong>World Labs 2025 年秋天先向少数用户开放第一个产品 Marble，从图片、视频或文字生成可以走进去的三维世界；2026 年 2 月 18 日宣布新融资 10 亿美元，投资方包括 Nvidia、AMD、Autodesk。2026 年 1 月，Yann LeCun 离开 Meta，在巴黎创办同样主打世界模型的 AMI Labs。两年间，「语言之外还要空间」从少数派说法变成了拥挤的赛道；但融资是对方向的投票，不是对结论的证明。</p>
+<p><strong>她自己公司的坦白。</strong>2026 年 6 月 3 日，World Labs 发表《<a href="https://www.worldlabs.ai/blog/taxonomy-of-world-models">A Functional Taxonomy of World Models</a>》，把「世界模型」拆成三类：给人看的渲染器、给程序算的模拟器、决定下一步动作的规划器，并说模拟器是「linchpin」（关键枢纽）。文章坦白：机器人演示「几乎都局限在高度受控的实验室环境里」；AI 生成的几何「可能看起来没错」，物理却是荒谬的；把画面质量和机器人所需的精度统一起来，是「当今世界模型研究的头号开放问题」。</p>
+<p>所以截至 2026 年底，诊断站住了，预言还在验证中。要判它站住，得看到机器人在实验室外的厨房、仓库和病房里可靠地干活，而且主要靠的是三维世界模型，而不是触觉或硬件的进步。这样的证据还没有出现。</p>
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>知觉心理学 · Gibson 的可供性（affordance）</b>：她说看到杯子就「想做点什么」，和 James Gibson 说的「环境直接提供行动的可能」是同一个直觉：知觉的产物是能做什么，而不是一张图。不像在哪：Gibson 认为知觉是直接的，不需要在脑子里重建一个三维模型；李飞飞的技术路线恰恰是先重建三维。</li>
+<li><b>神经科学 · Held 与 Hein 的小猫转盘（1963）</b>：一对小猫在同一转盘里看到同样的东西，一只自己走，一只被吊篮带着走；被动的那只后来不会用视觉引导动作。这是「看是为了做」最早的实验之一。不像在哪：它讲的是个体发育，台上讲的是物种进化和机器训练。</li>
+<li><b>东西方哲学 · Varela、Thompson、Rosch《具身心智》（1991）</b>：这本书把认知科学和佛教的正念传统放在一起读，提出「生成论」（enactivism）：认知是有身体的生物在行动中「带出」一个世界，而不是给一个现成的世界画像。「看与做的良性循环」很像它的口号。根本的分歧也在这里：生成论反对「表征一个预先给定的世界」，而世界模型正是在电脑里表征一个预先给定的三维世界。李飞飞借了具身的一半，留下了表征的一半。</li>
+<li><b>生物进化 · Nilsson 与 Pelger 的眼睛演化模型（1994）</b>：他们用保守参数估算，一块感光的皮肤长成带晶状体的相机眼，不到 40 万代就够。这支持「眼睛能在地质尺度上很快出现」，也提醒人：模型的起点就是一块已经能感光的组织，感光比眼睛古老得多。</li>
+</ul></div>
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>李飞飞 TED2024 演讲用 5.4 亿年前没有眼睛的黑暗海洋开场：黑不是因为缺光，而是因为缺少「看」。</li>
+<li>演讲的核心命题是「光看见不够，看是为了做和学」，把知觉和行动连起来的能力叫空间智能。</li>
+<li>玻璃杯、桌子和猫的照片演示了空间智能：大脑在一瞬间算出几何、位置和关系，并预测接下来会发生什么。</li>
+<li>BEHAVIOR 被定位成「行为的 ImageNet」，用三维模拟环境代替静态图片来训练机器人，但其论文承认任务对最先进方法仍是挑战。</li>
+<li>三叶虫不是第一批能感光的生物，其化石约 5.21 亿年前才出现，比寒武纪开始晚约 1800 万年。</li>
+<li>「视觉点燃寒武纪大爆发」来自 Andrew Parker 2003 年的光开关假说，是有争议的假说而非定论。</li>
+<li>脑电控制机械臂做寿喜烧的 NOIR 实验，受试者是三位健康人，寿喜烧由一人花 43 分钟完成，技能选择的解码准确率约 42%。</li>
+<li>「大语言模型是黑暗中的文字匠」出自李飞飞 2025 年的长文《From Words to Worlds》，演讲本身没有批评大语言模型。</li>
+<li>VSI-Bench 和独立的空间关系测试都显示，多模态模型的空间推理明显不及人类；在 VSI-Bench 上，思维链提示也帮不上忙。</li>
+<li>Gibson 的可供性与「看到就想做」是同一直觉，但 Gibson 不需要内部三维重建，世界模型路线恰恰依赖它。</li>
+</ol>
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript">Fei-Fei Li — With spatial intelligence, AI will understand the real world（TED 逐字稿）</a></span><span class="d">TED2024 演讲全文，本页所有台上引语与数字的来源。</span></li>
+<li><span class="t"><a href="https://drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence">Fei-Fei Li — From Words to Worlds: Spatial Intelligence is AI's Next Frontier（2025）</a></span><span class="d">演讲之后的完整论纲，「黑暗中的文字匠」和世界模型三项能力的出处，用于「冰山下面」。</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2311.01454">Zhang et al. — NOIR: Neural Signal Operated Intelligent Robots for Everyday Activities（CoRL 2023）</a></span><span class="d">脑电控制寿喜烧演示的原始论文，受试者、用时和解码准确率均取自此处。</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2412.14171">Yang et al. — Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces（2024）</a></span><span class="d">VSI-Bench，量化多模态模型空间推理短板的基准，支撑「后来的命运」中的诊断部分。</span></li>
+<li><span class="t"><a href="https://www.worldlabs.ai/blog/taxonomy-of-world-models">World Labs — A Functional Taxonomy of World Models（2026）</a></span><span class="d">李飞飞公司对世界模型现状和开放问题的自述，用于判词。</span></li>
+<li><span class="t"><a href="https://rodneybrooks.com/why-todays-humanoids-wont-learn-dexterity/">Rodney Brooks — Why Today's Humanoids Won't Learn Dexterity（2025）</a></span><span class="d">独立于演讲者的批评：只靠视觉数据学不会灵巧操作，用于「后来的命运」。</span></li>
+</ul>
+</div>
+<footer>演讲精读 · 一场演讲，一个想法的来龙去脉 · 写于 2026-12-17</footer>
+
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>

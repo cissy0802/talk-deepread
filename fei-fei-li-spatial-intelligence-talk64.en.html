@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fei-Fei Li · "With spatial intelligence, AI will understand the real world" — Seeing is not enough</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="fei-fei-li-spatial-intelligence-talk64.html">中文 →</a></div>
+<header>
+<div class="kicker">TED · 2024</div>
+<h1>An ocean with no eyes: seeing is not enough, AI has to learn to act</h1>
+<p class="sub">Fei-Fei Li · "With spatial intelligence, AI will understand the real world"</p>
+<div class="modebar"><button class="on" id="btn-pop">Short</button><button id="btn-deep">Full</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>Fei-Fei Li's first words on the TED2024 stage were: "Let me show you something. To be precise, I'm going to show you nothing." The screen behind her was black. This, she said, was the ocean 540 million years ago. Sunlight reached into it, life crowded around the hydrothermal vents on the seafloor, and there was not a single eye.</p>
+<blockquote><span class="en">It wasn't dark due to a lack of light. It was dark because of a lack of sight.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>Then the first seeing animals arrived (trilobites, she said). Sight is thought to have set off the Cambrian explosion, nervous systems followed, seeing became understanding, understanding became action, and intelligence came out of it. Those half-billion years were a run-up to her real point: AI is now standing at the same threshold.</p>
+<p>Nine years earlier, on the same stage, she had talked about ImageNet, the giant dataset that taught computers to recognize pictures. Now machines could caption photos and even turn a sentence into video. Not enough, she said:</p>
+<blockquote><span class="en">Simply seeing is not enough. Seeing is for doing and learning.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>She showed a photo of a glass, a table and a cat, and asked anyone who felt like doing something to raise a hand. The audience laughed. In that split second, she explained, your brain worked out the glass's geometry, its place in 3D space, its relation to the table and the cat, and predicted what would happen next. This ability to link perception with action is what she calls spatial intelligence. She wants AI that can see, talk, and also act: "We want AI that can do."</p>
+<p>The second half was a run of lab prototypes: a single image turned into a 3D space you can walk into, the BEHAVIOR project teaching robots household chores in simulation, a robot arm making a sandwich from spoken instructions, and a person in an EEG cap steering a robot arm through a sukiyaki dinner using brain signals alone. Her conclusion: this "digital Cambrian explosion" won't be fully realized until computers and robots have spatial intelligence.</p>
+<p>A few things went unsaid. Trilobites were not the first organisms that could sense light, and their fossils turn up roughly 18 million years after the Cambrian began. The idea that vision lit the fuse is a contested 2003 hypothesis from the zoologist Andrew Parker. The sukiyaki demo comes from her lab's NOIR paper: the subjects were three healthy people, not paralyzed patients. One of them made the sukiyaki, which took 43 minutes. The robot ran steps picked from a pre-built skill library, the brain only chose which object and which step on a screen, and the decoder picked the right step about 42% of the time.</p>
+<p>What happened next? Five months after the talk she unveiled her startup, World Labs. In February 2026 it raised another $1 billion, and Yann LeCun left Meta to build "world models" too. The diagnosis half has been measured: her own VSI-Bench and independent tests both find that the best multimodal models still judge distance, direction and size far worse than people do. The other half, the idea that spatial intelligence is what unlocks a digital Cambrian explosion, is still a bet. In June 2026 World Labs itself conceded that robot demos remain almost entirely confined to controlled labs. Verdict: <strong>still open</strong>.</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>Talk</b> With spatial intelligence, AI will understand the real world · <b>Venue</b> TED2024, Vancouver, recorded 2024-04-16 · <b>Length</b> about 15 min · <b>Text</b> <a href="https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript">official TED transcript</a></div>
+<h2>The moment</h2>
+<p>The screen is black. The projector hasn't failed; she did it on purpose.</p>
+<blockquote><span class="en">Let me show you something. To be precise, I'm going to show you nothing.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>This is the world 540 million years ago. Sunlight reaches 1,000 meters below the surface, the vents are thick with life, and there are "No retinas, no corneas, no lenses." Then comes the best line of the talk:</p>
+<blockquote><span class="en">It wasn't dark due to a lack of light. It was dark because of a lack of sight.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>A computer-vision scientist opens with a blank screen and spends the first minute on the origin of eyes. That minute sets the stakes for everything after it: <strong>AI, she is saying, stands where animals stood when they first opened their eyes.</strong></p>
+<h2>The speaker, and the year</h2>
+<p>Fei-Fei Li was born in Beijing in 1976, grew up in Chengdu, and emigrated to New Jersey as a teenager. While studying physics at Princeton she helped her parents run a dry-cleaning shop, a story she tells in her 2023 memoir <em>The Worlds I See</em>. She became a Stanford computer science professor and co-director of the Stanford Institute for Human-Centered AI (HAI), and the press took to calling her the "godmother of AI."</p>
+<p>Her best-known work is ImageNet, a vast crowd-labeled image collection. In 2012 a deep neural network slashed the error rate in its annual challenge, a moment often treated as the start of the current deep-learning wave. In 2015 she came to TED for the first time to talk about it, under the title "How we're teaching computers to understand pictures."</p>
+<p>When she returned in April 2024, ChatGPT was more than a year old, OpenAI had shown its Sora video model two months earlier, and the whole industry was talking about language and generation. She talked instead about whether machines could understand three-dimensional space and act in it. Five months later she unveiled her startup, World Labs, with $230 million in initial funding and a co-founder list that included Ben Mildenhall, the inventor of NeRF (a method for reconstructing 3D scenes from photos). In hindsight, the talk was that company's public manifesto.</p>
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>Diffusion model</b>: a model that generates images or video by removing noise step by step; video generators like Sora use it.</li>
+<li><b>Spatial intelligence</b>: Li's term for the ability to perceive 3D space, reason about it and act in it.</li>
+<li><b>EEG</b>: recording the brain's electrical activity through electrodes on the scalp, with no surgery.</li>
+<li><b>World model</b>: a model that represents a world internally and can predict what happens after a given action.</li>
+</ul></div>
+<h2>The talk, in full</h2>
+<p>She begins in the dark. Some 540 million years ago the first organisms that could sense light appeared (trilobites, she says), "First to discover that there is something other than oneself." The ability to see "is thought to" have ushered in the Cambrian explosion, when a huge variety of animal species entered the fossil record. What began as passively letting light in soon became active: the nervous system began to evolve. She closes those half-billion years with four short sentences:</p>
+<blockquote><span class="en">Sight turning to insight. Seeing became understanding. Understanding led to actions. And all these gave rise to intelligence.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>Then she jumps to machines. Nine years earlier she had given an early progress report on computer vision from this stage, at a moment when three forces converged for the first time: neural network algorithms, the specialized hardware called GPUs, and big data, "Like the 15 million images that my lab spent years curating called ImageNet." She shows the curve of year-by-year progress in the ImageNet challenge, then her students' work on segmenting objects and predicting the dynamic relationships among them.</p>
+<p>Last time she had shown the first algorithm that could describe a photo in natural language, built with her former student Andrej Karpathy. She had pushed her luck and asked whether computers could do the reverse, and Karpathy said, "Ha ha, that's impossible." Now the impossible is possible: diffusion models turn sentences into photos and video. Her student and collaborators, she notes, built a video model called W.A.L.T months before OpenAI's Sora. On screen, a cat swims under a wave and comes out bone dry. "What a cat-astrophe." The room laughs.</p>
+<p>Here is the turn. For years, she says, she has been saying that taking a picture is not the same as seeing and understanding. Today she wants to add something:</p>
+<blockquote><span class="en">Simply seeing is not enough. Seeing is for doing and learning.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>We act on the world in 3D space and time, and from that we learn to see better and do better; what powers this virtuous cycle of seeing and doing is spatial intelligence. To make it felt, she shows a photo: a glass, a table, a cat. "Raise your hand if you feel like you want to do something." Laughter; plenty of people clearly want to reach in. In that split second, she explains, your brain took in the glass's geometry, its place in 3D space, its relation to the table and the cat, and predicted what would happen next.</p>
+<blockquote><span class="en">The urge to act is innate to all beings with spatial intelligence, which links perception with action.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>So to push AI beyond what it can do now, seeing and talking are not enough: "We want AI that can do."</p>
+<p>Then the evidence, all of it prototypes. The eye projects light into 2D images on the retina and the brain turns them into 3D, and nature took millions of years to get there. Now researchers at Google can turn a bunch of photos into a 3D space, her students can turn one image into a 3D shape, a University of Michigan team turns a sentence into a 3D room layout, and Stanford colleagues generate endless explorable spaces from a single image. She calls these "the first budding signs," and then delivers the most sweeping line of the talk:</p>
+<blockquote><span class="en">What nature did to us implicitly in our individual minds, spatial intelligence technology can hope to do for our collective consciousness.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>Then robots. A decade ago ImageNet used millions of high-quality photos to teach computers to see; "Today, we're doing the same with behaviors and actions to train computers and robots how to act in the 3D world." This time the raw material is not static images but 3D simulation environments where robots can practice endlessly, a project called BEHAVIOR. She also shows a robot arm that follows spoken instructions with the help of a large language model: opening a drawer, unplugging a phone, making a sandwich from bread, lettuce and tomato. "Typically I would like a little more for my sandwich, but this is a good start."</p>
+<p>The real-world example is health care. Her lab and Stanford's medical school are piloting sensors that catch clinicians entering patient rooms without washing their hands and warn care teams when a patient is at risk of falling. She calls this "ambient intelligence," extra pairs of eyes; but patients and clinicians also need extra pairs of hands. The last demo: "Or imagine patients with severe paralysis controlling robots with their thoughts." In the video, a robot arm cooks a Japanese sukiyaki meal, controlled only by brain signals picked up through a non-invasive EEG cap. Applause.</p>
+<p>She returns to the primordial ocean. The emergence of vision half a billion years ago turned a world of darkness upside down and set off the evolution of intelligence in animals; AI's progress over the past decade is just as astounding, but:</p>
+<blockquote><span class="en">But I believe the full potential of this digital Cambrian explosion won't be fully realized until we power our computers and robots with spatial intelligence, just like what nature did to all of us.</span><cite>— Fei-Fei Li, TED2024</cite></blockquote>
+<p>She ends on people: keep humans at the center, and robots become not just tools but trusted partners. In fifteen minutes she never criticizes any other approach; large language models appear on stage as the robot arm's helper.</p>
+<h2>Below the iceberg</h2>
+<h3>The opening half-billion years are looser than they sound</h3>
+<p>She calls trilobites "the first organisms that could sense light." That is wrong. The single-celled alga <em>Chlamydomonas</em> has a light-sensing eyespot; trilobites are only among the earliest animals to leave complex compound eyes in the fossil record. The timing doesn't fit either. The Cambrian began about 539 million years ago, while a 2022 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9636250/">review of early trilobite evolution</a> in <em>Communications Biology</em> says trilobites appear "abruptly" in the fossil record about 521 million years ago. The earliest Cambrian is rich in shelly fossils but has no trilobites: for the first 18 million years or so of the explosion, trilobites weren't there.</p>
+<p>"Vision lit the Cambrian explosion" isn't settled either. It comes from the Australian zoologist Andrew Parker's 2003 book <em>In the Blink of an Eye</em>, the "Light Switch hypothesis": eyes appear, predation turns into an arms race, and body forms explode. On stage Li says the idea "is thought to" hold and never names Parker. The book drew mixed reviews, including one that pointed out that trilobites arrive too late (we read only excerpts of that review, not the full text). As a metaphor it works. As the confident history it sounds like on stage, it isn't solid.</p>
+<h3>The sukiyaki demo, as the paper reports it</h3>
+<p>The demo comes from her lab's <a href="https://arxiv.org/abs/2311.01454">NOIR</a> (Neural Signal Operated Intelligent Robots) paper, presented at the Conference on Robot Learning in 2023. The paper is explicit: the subjects were <strong>three healthy people</strong> (two men, one woman). All three did the 15 robot-arm tasks; the sukiyaki was done by only one of them. Across all 20 household tasks, it took 1.83 attempts on average to succeed once, and a successful run averaged 20.29 minutes. The sukiyaki succeeded on the first try, took 43.45 minutes, and involved 13 primitive actions on average.</p>
+<p>Nor does the robot "read" that you want sukiyaki. Each object on screen flickers at its own frequency, and whichever one you stare at shows up in your EEG (81.2% decoding accuracy). You then imagine moving your hands or feet to pick a skill such as pick, place or pour from a pre-built library, and that four-way choice is decoded correctly about 42.2% of the time. Around 80% of the time goes to human decision-making and decoding. A safety mechanism, clenching your jaw to confirm or interrupt an action, meant that no failure came from a decoding error. The "patients with severe paralysis" are the people the technology hopes to serve, not the people in the experiment.</p>
+<h3>An "ImageNet for actions" that its authors say isn't solved</h3>
+<p>The full version, <a href="https://arxiv.org/abs/2403.09227">BEHAVIOR-1K</a>, contains 1,000 everyday activities, 50 scenes and more than 9,000 objects annotated with physical and semantic properties, with the activity list drawn from a large survey of what people want robots to do for them. Yet the same abstract says these long-horizon, manipulation-heavy tasks "remain a challenge for even state-of-the-art robot learning solutions." ImageNet's scores climbed fast; in 2024 BEHAVIOR was still an exam where most questions had no good answers.</p>
+<h3>"Wordsmiths in the dark" is not in this talk</h3>
+<p>The most quoted phrase, that large language models are "wordsmiths in the dark," comes from her essay "From Words to Worlds," published November 10, 2025, a year and a half after the talk. That essay is the full argument: language models are "eloquent but inexperienced, knowledgeable but ungrounded"; the world's signals are "vastly more complex than that of a one-dimensional, sequential signal like language"; training data is far harder to gather than text; and a proper world model must be generative, multimodal and interactive (given an action, it outputs the next state). The essay also concedes that "AI's spatial capabilities remain far from human level."</p>
+<h2>What happened next</h2>
+<div class="fate"><p class="verdict">STILL OPEN · as of 2026-12</p><p>The diagnosis has been confirmed by measurement: today's multimodal models really are far worse than people at 3D spatial reasoning. The central prediction, that spatial intelligence is what will deliver a digital Cambrian explosion, has not been tested, and even her own company says a unified world model is years away.</p></div>
+<p><strong>The diagnosis: spatial reasoning is a weak spot, and it has been measured.</strong> Before the talk, in October 2023, Amita Kamath, Jack Hessel and Kai-Wei Chang <a href="https://arxiv.org/abs/2310.19785">tested 18 vision-language models</a> on relations like "left of" and "under." All did poorly; one scored 56% against 99% for humans. In December 2024 Li, NYU's Saining Xie and colleagues released <a href="https://arxiv.org/abs/2412.14171">VSI-Bench</a>, more than 5,000 questions about distance, size and direction in indoor videos. Multimodal models showed "competitive - though subhuman" visual-spatial intelligence, spatial reasoning was the main bottleneck, chain-of-thought prompting didn't help, and having the model first draw a "cognitive map" did improve its distance estimates. Note that Li is one of the authors.</p>
+<p><strong>Counter-evidence: the models aren't entirely in the dark.</strong> In 2023, MIT's Wes Gurnee and Max Tegmark found that <a href="https://arxiv.org/abs/2310.02207">Llama-2 holds linear representations of place and time</a>. Probes can read off cities' latitude and longitude, and the authors even found "space neurons" that encode coordinates; they suggest language models may have the basic ingredients of a world model. But coordinates on a map are not the geometry of a glass on a table, and the two findings don't connect yet.</p>
+<p><strong>The robotics half: independent doubt.</strong> In September 2025 the roboticist Rodney Brooks (iRobot co-founder, former MIT professor) published "Why Today's Humanoids Won't Learn Dexterity." His targets are humanoid companies like Tesla and Figure, not Li, but he hits the same link from seeing to doing: "Human dexterity relies on a rich sense of touch," and visual data "alone can't possibly be enough." On his account, understanding 3D space is still a whole sensory system away from skilled hands, a system the talk never mentions.</p>
+<p><strong>Money and direction: more people placing the bet.</strong> In fall 2025 World Labs opened its first product, Marble, to a limited set of users; it generates explorable 3D worlds from images, video or text. On February 18, 2026 the company announced $1 billion in new funding from investors including Nvidia, AMD and Autodesk. In January 2026 Yann LeCun left Meta to found AMI Labs in Paris, also built around world models. In two years "beyond language, space" went from a minority view to a crowded race. But funding is a vote on a direction, not proof of a conclusion.</p>
+<p><strong>Her own company's admissions.</strong> On June 3, 2026 World Labs published "<a href="https://www.worldlabs.ai/blog/taxonomy-of-world-models">A Functional Taxonomy of World Models</a>," splitting the term into renderers (images for people), simulators (state for programs) and planners (actions), and calling simulation "the linchpin." It concedes that robot demos have "Almost all" been "confined to heavily constrained laboratory setups"; that AI-generated geometry "can look correct" while producing nonsensical physics; and that reconciling visual quality with robot-grade precision is "the defining open problem in world model research today."</p>
+<p>So as of late 2026, the diagnosis holds and the prediction is still being tested. To call it confirmed, we would need robots working reliably outside the lab, in kitchens, warehouses and hospital wards, and doing so mainly because of 3D world models rather than advances in touch or hardware. That evidence hasn't arrived.</p>
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Perceptual psychology · Gibson's affordances</b>: Li's "you want to do something" when you see the glass is James Gibson's intuition that the environment directly offers possibilities for action; what perception delivers is what you can do, not a picture. The difference: Gibson held that perception is direct and needs no internal 3D reconstruction, while Li's technical program starts by reconstructing 3D.</li>
+<li><b>Neuroscience · Held and Hein's kitten carousel (1963)</b>: two kittens in the same carousel saw the same things, but one walked and the other rode in a gondola; the passive kitten later failed to use vision to guide its movements. It is one of the earliest experiments behind "seeing is for doing." The difference: it is about individual development, while the talk is about evolution and machine training.</li>
+<li><b>East-West philosophy · Varela, Thompson and Rosch, <em>The Embodied Mind</em> (1991)</b>: the book reads cognitive science alongside Buddhist mindfulness practice and proposes enactivism: cognition is an embodied creature bringing forth a world through action, not painting a picture of a ready-made one. "The virtuous cycle of seeing and doing" sounds like its slogan. The deep disagreement is right there too: enactivism rejects representing a pre-given world, and a world model is exactly a computer representation of a pre-given 3D world. Li borrows the embodiment half and keeps the representation half.</li>
+<li><b>Evolutionary biology · Nilsson and Pelger's eye-evolution model (1994)</b>: with deliberately pessimistic assumptions, they estimated that a light-sensitive patch could become a lensed camera eye in under 400,000 generations. That supports the idea that eyes could appear quickly on geological timescales, and it is a reminder that the model's starting point is tissue that already senses light; light sensing is far older than eyes.</li>
+</ul></div>
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Fei-Fei Li opened her TED2024 talk with the eyeless ocean of 540 million years ago: dark not for lack of light but for lack of sight.</li>
+<li>The talk's core claim is that simply seeing is not enough; seeing is for doing and learning, and the faculty linking perception to action is spatial intelligence.</li>
+<li>A photo of a glass, a table and a cat shows spatial intelligence at work: in a split second the brain computes geometry, position and relations, and predicts what comes next.</li>
+<li>BEHAVIOR is pitched as an ImageNet for actions, training robots in 3D simulation instead of on static images, yet its own paper says the tasks still defeat state-of-the-art methods.</li>
+<li>Trilobites were not the first organisms that could sense light, and their fossils appear around 521 million years ago, roughly 18 million years after the Cambrian began.</li>
+<li>The claim that vision triggered the Cambrian explosion is Andrew Parker's 2003 Light Switch hypothesis, a contested idea rather than settled history.</li>
+<li>The NOIR brain-controlled sukiyaki demo used three healthy subjects; one of them took 43 minutes, and skill selection was decoded correctly only about 42% of the time.</li>
+<li>"Wordsmiths in the dark" comes from Li's 2025 essay "From Words to Worlds"; the 2024 talk itself never criticizes large language models.</li>
+<li>VSI-Bench and independent spatial-relation tests show multimodal models reason about space far worse than humans; on VSI-Bench, chain-of-thought prompting doesn't help.</li>
+<li>Gibson's affordances share the "see it, want to act" intuition but need no internal 3D reconstruction, which is exactly what the world-model program relies on.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.ted.com/talks/fei_fei_li_with_spatial_intelligence_ai_will_understand_the_real_world/transcript">Fei-Fei Li — With spatial intelligence, AI will understand the real world (TED transcript)</a></span><span class="d">Full text of the TED2024 talk; the source of every on-stage quote and number on this page.</span></li>
+<li><span class="t"><a href="https://drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence">Fei-Fei Li — From Words to Worlds: Spatial Intelligence is AI's Next Frontier (2025)</a></span><span class="d">The full post-talk argument and the source of "wordsmiths in the dark" and the three world-model capabilities; used in Below the iceberg.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2311.01454">Zhang et al. — NOIR: Neural Signal Operated Intelligent Robots for Everyday Activities (CoRL 2023)</a></span><span class="d">The original paper behind the EEG sukiyaki demo; subjects, timings and decoding accuracies come from here.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2412.14171">Yang et al. — Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces (2024)</a></span><span class="d">VSI-Bench, the benchmark quantifying multimodal models' spatial weakness; supports the diagnosis in What happened next.</span></li>
+<li><span class="t"><a href="https://www.worldlabs.ai/blog/taxonomy-of-world-models">World Labs — A Functional Taxonomy of World Models (2026)</a></span><span class="d">Li's company's own account of where world models stand and what is unsolved; used for the verdict.</span></li>
+<li><span class="t"><a href="https://rodneybrooks.com/why-todays-humanoids-wont-learn-dexterity/">Rodney Brooks — Why Today's Humanoids Won't Learn Dexterity (2025)</a></span><span class="d">Independent criticism: visual data alone can't teach dexterity; used in What happened next.</span></li>
+</ul>
+</div>
+<footer>Talk Deep-Read · one talk, the full life of one idea · written 2026-12-17</footer>
+
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>
