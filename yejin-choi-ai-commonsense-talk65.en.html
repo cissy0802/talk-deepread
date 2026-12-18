@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yejin Choi · "Why AI is incredibly smart — and shockingly stupid" — passes the bar, fails the laundry</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="yejin-choi-ai-commonsense-talk65.html">中文 →</a></div>
+<header>
+<div class="kicker">TED2023 · 2023</div>
+<h1>Five shirts dry in five hours. How long for thirty?</h1>
+<p class="sub">Yejin Choi · "Why AI is incredibly smart — and shockingly stupid"</p>
+<div class="modebar"><button class="on" id="btn-pop">Short</button><button id="btn-deep">Full</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>April 2023, TED in Vancouver. The computer scientist Yejin Choi gives the room a grade-school puzzle. Five pieces of clothing are left to dry in the sun, and they take five hours. How long would thirty take? Everyone in the audience knows the answer: still five hours, because they dry at the same time. GPT-4, released barely a month earlier, said thirty hours.</p>
+<p>Another one. You have a 12-liter jug and a 6-liter jug, and you want to measure six liters. You just fill the 6-liter jug. GPT-4 produced four steps: fill the six, pour it into the twelve, fill the six again, pour it "very carefully" into the twelve, and then announce that the 6-liter jug now holds six liters, when it should be empty by then. The room laughed.</p>
+<p>The laughs carried the argument of the whole talk. That spring, GPT-4 had just passed the bar exam, and people were talking about sparks of artificial general intelligence. Choi was making a different point:</p>
+<blockquote><span class="en">AI today is unbelievably intelligent and then shockingly stupid.</span><cite>— Yejin Choi, TED2023</cite></blockquote>
+<p>She argued that this stupidity is not a random bug. It is the side effect of teaching AI through brute-force scale. You can patch the drying puzzle by adding similar examples to the training data. But you got it right the first time without drilling on a hundred variations, and children do not read a trillion words to pick up this kind of common sense.</p>
+<p>Her image for common sense was dark matter. Only five percent of the universe is ordinary matter we can see; the rest is dark matter and dark energy, invisible but bending even the path of light. In language, the visible part is text. The unwritten rules of how the world works (things fall down, a person crying is probably sad) are rarely written down, yet they shape how people speak and understand. Models that have read the whole internet have read exactly the part that leaves those rules out.</p>
+<p>Her remedy: stop relying on scale alone, which is so expensive that only a few companies can afford it. Build open repositories of commonsense and moral norms, and distill giant models into much smaller ones with better common sense. In her phrase, you don't reach the Moon by making the tallest building in the world one inch taller at a time.</p>
+<p>Three and a half years later, the two halves of the talk have fared differently. <strong>The diagnosis held.</strong> In 2024, researchers at Apple, and separately at the German nonprofit LAION and the Jülich Supercomputing Centre, gave top models grade-school problems with only the numbers or the wording changed, and scores swung wildly, sometimes collapsing. Choi herself said in 2024 that the drying puzzle had been patched, and a reworded version broke it again. <strong>The remedy held only in part.</strong> In one independent test, the model that handled these puzzles most robustly was OpenAI's large reasoning model, which spends more compute thinking, while its smaller sibling fell apart. Her open moral-norms dataset drew sharp criticism from ethics researchers. In 2025 she moved to Stanford and also took a research post at NVIDIA, where her work turned to teaching small models to reason. Verdict: <strong>partly holds</strong>. She diagnosed the problem correctly. Nobody has yet made the path that avoids extreme scale work.</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>Talk</b> Why AI is incredibly smart — and shockingly stupid · <b>Venue</b> TED2023, Vancouver, recorded 2023-04-17 · <b>Length</b> about 16 minutes (including a Q&amp;A with Chris Anderson) · <b>Transcript</b> <a href="https://www.ted.com/talks/yejin_choi_why_ai_is_incredibly_smart_and_shockingly_stupid/transcript">official TED transcript</a></div>
+<h2>The moment</h2>
+<p>By the third puzzle the audience had already laughed twice. "Would I get a flat tire by bicycling over a bridge that is suspended over nails, screws and broken glass?" GPT-4 said yes, highly likely.</p>
+<p>Choi did not stop at the laugh. She took the mistake apart: the model failed to reason that if the bridge is <em>suspended over</em> the sharp objects, its surface never touches them. This was not missing knowledge. The model "knows" what suspended means and where a tire meets the road. It just never put the pieces together. Then she turned to the audience:</p>
+<blockquote><span class="en">OK, so how would you feel about an AI lawyer that aced the bar exam yet randomly fails at such basic common sense?</span><cite>— Yejin Choi, TED2023</cite></blockquote>
+<p>That question turned three jokes into a serious problem. Nobody can tell in advance which question will make the model suddenly stupid.</p>
+<h2>The speaker, and the year</h2>
+<p>Yejin Choi did her undergraduate degree at Seoul National University and her PhD at Cornell (2010). At the time of the talk she was a professor at the University of Washington and led a team at the Allen Institute for AI (AI2), a nonprofit research lab. On stage she called herself "a computer scientist of 20 years" who works "at a university and nonprofit research institute," and so "cannot afford a massive GPU farm". In 2022 she received a MacArthur Fellowship, which cited her work on getting AI to reason about everyday situations and named her group's commonsense dataset ATOMIC and model COMET.</p>
+<p>When she and her students started on common sense a few years earlier, she said, they were warned off: it was a research topic of the '70s and '80s, it would never work, and you should not even "say the word to be taken seriously." By 2023 the warning had flipped: don't bother, ChatGPT has almost solved it.</p>
+<p>ChatGPT was less than six months old. GPT-4 had come out in March, and a Microsoft Research paper said it showed "sparks of AGI," a phrase she used on stage. Her audience was not the AI skeptics. It was the people who believed that if you scale things up, magic will arise.</p>
+<div class="glossary"><ul>
+<li><b>Large language model (LLM)</b>: a neural network trained on enormous amounts of text to predict the next word. ChatGPT and GPT-4 are examples.</li>
+<li><b>Common sense</b>: rules about the world that everyone knows and almost nobody writes down, such as the fact that clothes in the sun dry together. Choi singled out naive physics and folk psychology (everyday guesses about what other people think and feel).</li>
+<li><b>Knowledge graph</b>: knowledge stored as event, relation and inference entries, e.g. "X gets caught in the rain, X wants, to change clothes."</li>
+</ul></div>
+<h2>The talk, in full</h2>
+<p>She opened with Voltaire: "Common sense is not so common." Then she gave the opponent its due. AI had beaten a world-class Go champion, aced college admission tests and passed the bar exam. AI today is like Goliath, "literally very, very large," reportedly trained on tens of thousands of GPUs and a trillion words. Many believe its mistakes can be fixed with brute force, bigger scale and more resources. "What possibly could go wrong?"</p>
+<p>First the societal problems. Training is so expensive that only a few companies can do it, so power is concentrating. Outside researchers cannot inspect these models, which leaves AI safety at the mercy of those few companies. And there is the carbon footprint. Then two intellectual questions. Can AI without robust common sense be truly safe for humanity? And is brute-force scale the only way, or even the correct way, to teach AI?</p>
+<p>The frame for the talk is David against Goliath. She borrowed from <em>The Art of War</em>, "in my interpretation," three maxims: know your enemy, choose your battles, innovate your weapons.</p>
+<p><strong>Know your enemy</strong> means evaluating AI with scrutiny. If it passes the bar exam, does it have robust common sense? Hence the three puzzles: drying clothes, measuring water, a bridge over nails. She called this mix of brilliance and stupidity "an unavoidable side effect of teaching AI through brute-force scale." Scale optimists might say: just add similar examples as more training data. Her reply:</p>
+<blockquote><span class="en">Children do not even read a trillion words to acquire such a basic level of common sense.</span><cite>— Yejin Choi, TED2023</cite></blockquote>
+<p><strong>Choose your battles</strong>: which fundamental question should we tackle now to break the dominance of extreme-scale AI? Common sense, she said, is near the top. Here came the dark-matter analogy. Only five percent of the universe is normal matter we can see and touch. The remaining 95 percent is dark matter and dark energy, invisible but detectable because it bends the visible world, even the path of light. In language, the visible part is the text, and "the dark matter is the unspoken rules about how the world works," including naive physics and folk psychology, which shape how people use and interpret language.</p>
+<p>Why does common sense matter for safety? She retold the philosopher Nick Bostrom's paperclip thought experiment: an AI asked to maximize paperclips decides to turn humans into paperclips. Adding an explicit rule against killing humans would not help, because the AI might go ahead and kill all the trees. The list of things it obviously should not do while making paperclips is endless and cannot be written out. Only common sense covers it.</p>
+<p>Then the line that carried the most weight. Extreme-scale models do acquire more and more commonsense knowledge, "I'll give you that," she said, yet they still stumble on problems children can solve:</p>
+<blockquote><span class="en">And you don’t reach to the Moon by making the tallest building in the world one inch taller at a time.</span><cite>— Yejin Choi, TED2023</cite></blockquote>
+<p><strong>Innovate your weapons</strong> came down to data and algorithms. Modern AI trains on three kinds of data: raw web text, examples crafted specifically for AI training, and human judgments of AI output, known as human feedback. Raw web data alone is "loaded with racism and sexism and misinformation," so garbage in, garbage out. The newest systems rely on the other two kinds, like specialized textbooks plus human tutors who give constant feedback. That data is mostly proprietary and reportedly costs tens of millions of dollars, and nobody outside knows what is in it. She argued it should be open, which is why her teams at UW and AI2 build commonsense knowledge graphs and moral norm repositories that are "fully open," so anyone can inspect and correct them.</p>
+<p>On algorithms, her view was that large language models, however impressive, may not be built to serve as reliable knowledge models. They acquire knowledge as a byproduct of predicting the next word rather than as the goal of learning, and the side effects are hallucination and missing common sense.</p>
+<blockquote><span class="en">Now, in contrast, human learning is never about predicting which word comes next, but it's really about making sense of the world and learning how the world works.</span><cite>— Yejin Choi, TED2023</cite></blockquote>
+<p>The concrete direction she offered was symbolic knowledge distillation. You take a very large language model (one she joked she "couldn't fit into the screen because it's too large") and compress it into much smaller commonsense models. Along the way you generate symbolic commonsense entries that people can inspect and correct. She closed by saying that AI is becoming almost "a new intellectual species" with strengths and weaknesses unlike ours. If we want it to be sustainable and humanistic, we have to teach it common sense, norms and values.</p>
+<p>In the Q&amp;A, TED's Chris Anderson pushed twice. First, how does a child acquire common sense, apart from more input and human feedback? She answered that children form hypotheses, run experiments, interact with the world, and abstract concepts about how it works. Second, he restated her image as extending a building "a foot at a time" (she had said an inch) and said most people's experience felt like breathtaking acceleration. She conceded that scaling "really enhances the performance across the board" and that there is "real learning happening." But the quality of learning is not there yet, and nobody knows whether scale alone will get there. Then she added a line that would matter later:</p>
+<blockquote><span class="en">I'm not imagining that the smaller is the better either, by the way.</span><cite>— Yejin Choi, TED2023 Q&amp;A</cite></blockquote>
+<p>There might be a "Goldilocks Zone" of scale, she said, and beyond it the winning recipe might be something else. By the end of the Q&amp;A, David against Goliath had softened into a milder position: David need not be small, but growing taller will not be enough.</p>
+<h2>Beneath the surface</h2>
+<p>The line about compressing a huge model into small commonsense models refers to her group's paper "Symbolic Knowledge Distillation" (West et al., posted October 2021, published at NAACL 2022). The method uses the 175-billion-parameter GPT-3 as a teacher to write a commonsense knowledge graph automatically, ATOMIC<sup>10x</sup>, with 6.5 million event-inference entries. When humans checked a sample, only 78.5% were judged acceptable. Then came the key step. The team had humans rate 10,000 generated entries, trained a "critic" model on those ratings, and used it to filter out bad entries. Filtered down to 2.5 million entries, acceptability rose to 96.4%, nearly ten points above the human-written ATOMIC<sup>20</sup><sub>20</sub> (600,000 entries, 86.8%). A 1.5-billion-parameter student model trained on this data scored 87.5% in human evaluation of commonsense inferences, beating its teacher GPT-3 (73.3%) at more than a hundred times smaller.</p>
+<p>That is much narrower than the stage version. First, "beats the teacher" applies to one kind of common sense, the causal and social inferences in the ATOMIC format ("X does something; what does X probably want next"). It is not a general small model that handles the drying puzzle better. Second, the method does not get around the big model. It <strong>depends</strong> on it: GPT-3 is still the source of the knowledge, and humans move into the critic's chair instead of writing entries by hand. On stage, David fights Goliath. In the paper, David is distilled from Goliath.</p>
+<p>The "moral norm repositories" refer to the Delphi project (Jiang et al., preprint 2021, published in <em>Nature Machine Intelligence</em> in January 2025). The team assembled 1.7 million crowdsourced moral judgments of everyday situations, the Commonsense Norm Bank, and trained Delphi on them. On unseen test items it agreed with the human labels 92.8% of the time, against 60.2% for GPT-3. The public Delphi demo drew over four million queries, many of its answers were plainly biased and widely reported, and the paper itself concedes "susceptibility to pervasive biases and inconsistencies." The talk does not name Delphi or mention the episode. It only says the data is "fully open so that anybody can inspect the content and make corrections."</p>
+<p>Her group's papers from those months put "smart and stupid" in harder terms. "Faith and Fate" (Dziri et al., posted a month after the talk, NeurIPS 2023) found that GPT-4 solved three-digit by three-digit multiplication zero-shot only 59% of the time. The authors argue that these models reduce multi-step reasoning to "linearized subgraph matching": they handle combinations of steps they have seen and fail on new ones, and errors compound quickly as tasks grow more complex. In October 2023, "The Generative AI Paradox" (West et al.) turned the observation into a hypothesis. Because models are trained directly to produce expert-like outputs, their ability to generate need not depend on their ability to understand. In humans, understanding almost always comes first. That is the theory behind the "new intellectual species" line.</p>
+<h2>What happened next</h2>
+<div class="fate"><p class="verdict">Partly holds · as of 2026-12</p><p>Independent research has repeatedly confirmed the diagnosis that models are brilliant but brittle and break when a question is reworded. The remedy of avoiding extreme scale through open commonsense resources and small models has not delivered. The most robust gains came from large models that spend more compute on reasoning.</p></div>
+<p><strong>The diagnosis held.</strong> In June 2024, Nezhurina and colleagues at the German nonprofit LAION and the Jülich Supercomputing Centre published the "Alice in Wonderland" paper. The whole problem is one sentence: "Alice has N brothers and she also has M sisters. How many sisters does Alice’s brother have?" GPT-4, Claude 3 Opus and other top models scored poorly on average and swung wildly when only the numbers changed, often wrapping wrong answers in plausible-sounding explanations. In October 2024, Mirzadeh and colleagues at Apple released GSM-Symbolic. They turned grade-school math problems into templates, and changing only the numbers lowered every model's score. Adding one clause that sounds relevant but is not caused drops of up to 65%. Neither group belongs to Choi's lab, and both findings have the same shape as her three puzzles: passing exams is not the same as reasoning. In a July 2024 Quanta podcast, Choi herself said the drying puzzle "seemed to be fixed" soon after it went public, but a reworded variant sent ChatGPT back to multiplying and getting it wrong. Machines, she said, are "strikingly brittle."</p>
+<p><strong>The concentration claim held too.</strong> Stanford's 2024 AI Index estimated that GPT-4 used about $78 million worth of compute to train and Google's Gemini Ultra about $191 million. In 2023, industry produced 51 notable machine learning models, academia 15.</p>
+<p><strong>The remedy went sideways.</strong> The fifth version of the Alice paper (March 2025) added OpenAI's reasoning models from September 2024. On the harder AIW+ variants, o1-preview answered robustly across nearly every variation, a "clear exception" among all the models tested. On an even harder "colleague circles" version it broke down too, though it still clearly led. The smaller o1-mini, which OpenAI had said outperformed o1-preview on the AIME high-school math competition, sank close to zero on these commonsense puzzles. In this evidence at least, the more robust model was the larger one that thinks longer, not the smaller one. That fits the caveat she added in the Q&amp;A, that smaller is not necessarily better. She left herself that room in 2023, and the results since then show she needed it.</p>
+<p>The open moral-norms route drew its own criticism. In November 2021, six researchers including Zeerak Talat, Ryan Cotterell and Adina Williams published "A Word on Machine Ethics: A Response to Jiang et al." They pointed out that each Norm Bank item was labeled by only three crowdworkers, with a simple majority taken as the answer, and that the bank mixes in judgments that are not moral at all. Delphi calls itself a model of descriptive ethics, yet it returns a verdict for any input, so in practice it is an inconsistent model of normative ethics. And treating the majority's judgment as the moral standard tends to reproduce the status quo. Openness answers the transparency question. It does not answer "whose morality?"</p>
+<p>Choi's own path tells the same story. In January 2025 she moved from UW and AI2 to Stanford's Institute for Human-Centered AI (HAI), still describing current LLMs as "excessively large, expensive, and limited to the few tech companies capable of building them," and naming small language models as a direction she wanted to pursue. She is also a distinguished scientist at NVIDIA, where her research includes large reasoning models. In a January 2026 TWIML podcast episode she talked about using synthetic data, imitation learning and reinforcement learning to close the reasoning gap between small and large models. The line she drew on stage still stands. It has just moved closer to Goliath.</p>
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Philosophy · Wittgenstein's "hinge propositions"</b>: In <em>On Certainty</em>, Wittgenstein described beliefs such as "the earth existed long before my birth" that are never doubted, like hinges that every doubt turns on. Choi's dark matter has the same structure: nobody doubts these things, so nobody writes them down, so models never read them. The difference matters more. For Wittgenstein, hinges are not items of knowledge you can learn one by one but part of how we act, a fundamental challenge to encoding common sense as knowledge-graph entries.</li>
+<li><b>Cognitive science · Polanyi's tacit knowledge</b>: In <em>The Tacit Dimension</em> (1966), Michael Polanyi wrote that "we can know more than we can tell." The similarity is that common sense is missing from text. The difference is that Polanyi meant skills like recognizing a face that resist being put into words, while Choi's examples are inferences that fit in one sentence. Nobody bothers to say them.</li>
+<li><b>Robotics · Moravec's paradox</b>: In the 1980s Hans Moravec observed that what is hard for humans, like chess, is easy for AI, and what is easy, like walking or grasping, is hard. "Passes the bar, fails the laundry" is that paradox moved inside language. Unlike Moravec's case, which he traced to sensorimotor skills refined over evolutionary time, the drying puzzle requires no body at all.</li>
+</ul></div>
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>In 2023, GPT-4 could pass the bar exam yet said that if five shirts dry in five hours, thirty would take thirty hours.</li>
+<li>Yejin Choi argued that being unbelievably intelligent and shockingly stupid is a built-in side effect of training AI by brute-force scale, not a random bug.</li>
+<li>Adding a failed puzzle to the training data patches that one case, but humans and children answer commonsense questions without drilling on similar examples.</li>
+<li>Common sense is the dark matter of language: unwritten rules about how the world works that still shape how people use and understand words.</li>
+<li>Extreme-scale models are so costly that only a few companies can train them, and outside researchers cannot properly inspect them.</li>
+<li>Symbolic knowledge distillation had GPT-3 generate commonsense entries, filtered them with a critic trained on human ratings, and produced a student over a hundred times smaller that beat the teacher.</li>
+<li>The student's win in symbolic knowledge distillation covers only ATOMIC-style causal and social inferences, and the knowledge still comes from a large model.</li>
+<li>Delphi learned from 1.7 million crowdsourced moral judgments; critics argued that majority-vote morality reproduces the status quo and blurs descriptive and normative ethics.</li>
+<li>The 2024 "Alice in Wonderland" and GSM-Symbolic studies showed that changing a number or adding one irrelevant clause makes top models' scores swing sharply.</li>
+<li>Wittgenstein's hinge propositions suggest that the most basic common sense may not be knowledge you can enter item by item but part of how we act.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.ted.com/talks/yejin_choi_why_ai_is_incredibly_smart_and_shockingly_stupid/transcript">Yejin Choi, "Why AI is incredibly smart — and shockingly stupid," TED2023 transcript</a></span><span class="d">The source for every quotation and every in-talk number on this page, including the Q&amp;A.</span></li>
+<li><span class="t"><a href="https://aclanthology.org/2022.naacl-main.341/">West et al., "Symbolic Knowledge Distillation: from General Language Models to Commonsense Models" (NAACL 2022)</a></span><span class="d">The source for the 6.5M entries, 78.5% to 96.4%, and the 1.5B-parameter student in "Beneath the surface."</span></li>
+<li><span class="t"><a href="https://doi.org/10.1038/s42256-024-00969-6">Jiang et al., "Investigating machine moral judgement through the Delphi experiment" (Nature Machine Intelligence, 2025)</a></span><span class="d">The published version of Delphi and the Commonsense Norm Bank; the 1.7M, 92.8% and 60.2% figures are from its <a href="https://arxiv.org/abs/2110.07574">arXiv preprint</a>.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2111.04158">Talat et al., "A Word on Machine Ethics: A Response to Jiang et al. (2021)"</a></span><span class="d">The critique of Delphi in "What happened next": three annotators and a majority vote, and the descriptive versus normative confusion.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2406.02061">Nezhurina et al., "Alice in Wonderland: Simple Tasks Showing Complete Reasoning Breakdown in State-Of-the-Art Large Language Models" (v5, 2025)</a></span><span class="d">Evidence independent of the speaker: top models breaking down on simple commonsense problems, and o1-preview versus o1-mini. See also <a href="https://arxiv.org/abs/2410.05229">GSM-Symbolic</a> (Apple, 2024).</span></li>
+<li><span class="t"><a href="https://www.quantamagazine.org/will-ai-ever-have-common-sense-20240718/">Quanta Magazine, The Joy of Why: "Will AI Ever Have Common Sense?" (July 2024)</a></span><span class="d">Choi's own account of the drying puzzle being patched and breaking again. "Faith and Fate" is <a href="https://arxiv.org/abs/2305.18654">arXiv 2305.18654</a>; cost figures are from the <a href="https://hai.stanford.edu/ai-index/2024-ai-index-report">Stanford AI Index 2024</a>.</span></li>
+</ul>
+</div>
+<footer>Talk Deep-Read · one talk, the full life of one idea · written 2026-12-18</footer>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>
