@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Jennifer Doudna &middot; "CRISPR's next advance is bigger than you think" &mdash; editing the bacteria that gave us the scissors</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="doudna-crispr-microbiome-talk66.html">中文 →</a></div>
+<header>
+<div class="kicker">TED · 2023</div>
+<h1>Editing the bacteria that gave us the scissors</h1>
+<p class="sub">Jennifer Doudna · "CRISPR's next advance is bigger than you think"</p>
+<div class="modebar"><button class="on" id="btn-pop">Short</button><button id="btn-deep">Full</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>The only laugh in the whole talk comes while she is ticking off the three things humans can currently do to a gut microbiome: antibiotics are carpet bombing and breed resistance; diet and probiotics hit nothing in particular and often don't work; and as for faecal transplants&nbsp;&mdash;</p>
+<blockquote><span class="en">Fecal transplants face various challenges to both effectiveness and acceptance.</span><cite>&mdash; Jennifer Doudna, TED2023</cite></blockquote>
+<p>(Laughter.) This is seven and a half minutes from a Nobel laureate in chemistry on the main TED stage, recorded on 17 April 2023 in Vancouver. When the laugh dies down she produces the alternative: <strong>CRISPR is a scalpel</strong>, able to change one kind of bacterium without disturbing all the others.</p>
+<p>Her argument closes a neat loop. CRISPR was learned from the immune mechanism bacteria use against viruses; for a decade people have aimed it at humans and at rice, and it has already cured patients of sickle cell disease. The next step is to turn it back around&nbsp;&mdash; <strong>to rewrite the bacteria that handed us the scissors</strong>, and not one strain at a time in a dish, but inside the communities where they actually live. She gives the new field a name: <strong>precision microbiome editing</strong>.</p>
+<p>Why now? Because her colleague Jill Banfield's metagenomics solved the problem of not being able to see: fewer than 1% of the world's microbial species can be grown in a lab, and the other 99% can now be read straight out of the environment and drawn as a blueprint of the community. The talk names two targets. Cow burps&nbsp;&mdash; specific microbiome compositions, she says, can cut methane by up to 80%, and editing a calf's microbiome at birth would make that animal low-emitting for life. And childhood asthma&nbsp;&mdash; up to 300 million people affected worldwide, a number growing 50% each decade, with her team having found that a molecule made in the gut microbiome is linked to asthma developing.</p>
+<p>What the talk does not say is that it is a funding pitch. On the day it was recorded, TED's Audacious Project announced $70 million for the programme she and Banfield lead. And that line on stage&nbsp;&mdash; we now have the ability to edit entire populations of microbes&nbsp;&mdash; rested on a 2022 paper in which the member successfully edited inside a lab-grown infant gut community was <strong>the only member that could be edited at all: E. coli</strong>, and what went in was antibiotic-resistance markers.</p>
+<p>Three and a half years on (December 2026) the idea is still open, and the way it is open is interesting: <strong>the platform really did take a big step forward, but mostly someone else took it</strong>. In November 2025 a Columbia University team reported MetaEdit in <i>Science</i>&nbsp;&mdash; precise editing of native Bacteroides inside the guts of live mice, and of segmented filamentous bacteria, which cannot be cultured at all. Meanwhile neither of the talk's two applications has published an animal or human trial result: on the cattle side, 2026 was spent using AI to hunt for targets; on the asthma side, the population evidence for that molecule comes from what its own authors call two small birth cohorts, of 41 and 50 infants.</p>
+<p>Doudna knows how the ledger reads. In December 2026, in <i>Nature</i>'s stocktake of CRISPR medicine, she said the speed of progress is astounding&nbsp;&mdash; but also, "The question is how to scale. How do we reach more people?" The only approved CRISPR therapy has been started by just 750 people worldwide in three years.</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>Talk</b> CRISPR's next advance is bigger than you think · <b>Occasion</b> TED2023, Vancouver · <b>Recorded</b> 2023-04-17 · <b>Length</b> 7 min 36 s (~1,005 words) · <b>Transcript</b> <a href="https://www.ted.com/talks/jennifer_doudna_crispr_s_next_advance_is_bigger_than_you_think/transcript">TED official</a></div>
+<h2>That moment</h2>
+<p>In seven and a half minutes the transcript records exactly one laugh, and its placement is precise.</p>
+<p>Doudna is explaining a technical problem: why humans still cannot control the microbial communities living on and inside them. She rules out the existing options one by one, like someone reading a list&nbsp;&mdash; antibiotics affect the entire microbiome and overuse breeds resistance; diet and probiotics are nonspecific and often ineffective; and then the third item:</p>
+<blockquote><span class="en">Fecal transplants face various challenges to both effectiveness and acceptance.</span><cite>&mdash; Jennifer Doudna, TED2023</cite></blockquote>
+<p>The transcript gives the next line to itself: (Laughter).</p>
+<p>She never explains "acceptance" and does not need to&nbsp;&mdash; the room fills in the picture. It is the one place in the talk where she lets the audience do the talking for her, and it carries real weight: it turns "none of the current options work" from a technical list into an embarrassment everyone can feel. As the laugh fades she produces the alternative: "But with CRISPR, we have a tool that works like a scalpel." A Nobel laureate, on the TED stage, using a poop joke to get from problem to solution.</p>
+<h2>The speaker, and that year</h2>
+<p>Jennifer Doudna is a co-inventor of CRISPR genome editing, shared the 2020 Nobel Prize in Chemistry with Emmanuelle Charpentier, and directs the Innovative Genomics Institute (IGI) at UC Berkeley. Only one detail really needs remembering: CRISPR was not invented, it was <strong>read</strong>&nbsp;&mdash; it was bacteria's immune system against viral infection, and humans merely stripped it out and used it as a tool. That fact drives every rhetorical move in this talk.</p>
+<p>April 2023 was not an arbitrary moment either. CRISPR was in the best window of its history: the CRISPR-based sickle cell therapy had just finished its pivotal trial and would, months later, become the first approved CRISPR medicine in the world. Whether the technology works was no longer the question; where it goes next was.</p>
+<p>Who was in the room matters just as much. The talk was recorded at TED2023 on 17 April 2023&nbsp;&mdash; and on that same day TED's Audacious Project announced <strong>$70 million</strong> for "Engineering the Microbiome with CRISPR to Improve our Climate and Health," co-led by Doudna and the earth scientist Jill Banfield, run out of IGI at Berkeley with UC Davis and UC San Francisco, the largest science project Audacious had funded to that point. In other words: this is not a progress report, it is the public version of a pitch that had already closed.</p>
+<div class="glossary"><ul>
+<li><b>Microbiome</b>: all the microbes living in one place (a gut, soil, a cow's stomach) plus their genes. The point is the "-ome" &mdash; they shape each other rather than acting as a pile of independent bacteria.</li>
+<li><b>Metagenomics</b>: skip culturing, sequence all the DNA in an environmental sample, then reassemble individual species' genomes computationally.</li>
+<li><b>Methanogen</b>: a microbe (an archaeon) that turns carbon into methane in oxygen-free settings &mdash; cow stomachs, rice paddies and landfills are full of them.</li>
+</ul></div>
+<h2>The talk, in full</h2>
+<p>The opening is plain speech&nbsp;&mdash; "The essence of being human is that we solve problems"&nbsp;&mdash; and then she twists the word "collaboration": the partner is not another country or another lab but "the bacteria and other microbes that live in, on and around us." That twist is the structural hinge of the whole talk: <strong>a technology told as a relationship</strong>.</p>
+<p>The first movement is provenance. Bacteria are small, but they have repeatedly inspired transformative innovations, including the cornerstone of her own research: CRISPR came from studying how bacteria fight viral infection. She hands non-specialists a metaphor they can grab immediately&nbsp;&mdash; with CRISPR we can use DNA like a word processor, to find, cut and paste text. Then the record: patients with devastating disorders like sickle cell disease have been cured, and disease- and drought-resistant rice exists.</p>
+<p>The second movement is the turn, and the thesis sentence: the next world-changing advance will not come from continuing to edit individual organisms but from raising the unit of editing.</p>
+<blockquote><span class="en">We now have the ability to use CRISPR to edit entire populations of tiny microbes, called microbiomes, that live in and on our bodies.</span><cite>&mdash; Jennifer Doudna, TED2023</cite></blockquote>
+<p>Note the tense: we <i>now have</i> the ability, not we hope to. What sits underneath that sentence is the whole of the next section.</p>
+<p>The third movement explains why communities, not species. For decades scientists studied bacteria one organism at a time, as if each behaved independently; but bacterial behaviours, good and bad, result from interactions inside complex microbiomes. Hence two bets: in humans, dysfunctional gut microbiomes are associated with diseases as different as Alzheimer's and asthma; in farm animals, microbiomes produce methane&nbsp;&mdash; while healthy microbiomes can prevent disease and cut emissions. The problem becomes an engineering sentence: we need a way to control these microbial communities <strong>precisely and reproducibly</strong>.</p>
+<p>The fourth movement is the list the laugh interrupted&nbsp;&mdash; antibiotics, diet and probiotics, faecal transplants, each dismissed&nbsp;&mdash; and then the scalpel: CRISPR can change one kind of bacterium without affecting all the others. Next comes the second obstacle, and the point where Banfield enters the story: less than 1% of the world's microbial species have been grown and studied in the lab, and metagenomics turns the other 99% into a blueprint that tells us which gene in which organism to touch. The two breakthroughs together are precision microbiome editing.</p>
+<p>The last movement pushes the scale up to the planet. She first concedes an asymmetry: the poorest countries and people are most affected by climate change, and the problem was created by the wealthiest. Then methane: specific microbiome compositions in livestock can reduce emissions by up to 80%, but doing it today requires daily interventions at enormous expense and does not scale. Precision editing offers a different time structure&nbsp;&mdash; modify a calf's microbiome at birth and you limit that animal's climate impact for its <strong>entire lifetime</strong>; it also pays for farmers, since less methane means feed converts into food more efficiently. She extends the reach to landfills, wastewater and rice paddies, and gives the biggest number: microbiomes generate up to two-thirds of all global methane emissions. On the human side it is asthma: up to 300 million people affected, growing 50% a decade, falling disproportionately on lower-income children&nbsp;&mdash; and editing away the ability to make the offending molecule would be a noninvasive therapy.</p>
+<p>The close returns to the loop, and is the line that sounds most like her:</p>
+<blockquote><span class="en">I think it’s fascinating that we can now use CRISPR to edit the same tiny organisms that gave us CRISPR. In doing so, we’re collaborating with the ultimate partner: nature.</span><cite>&mdash; Jennifer Doudna, TED2023</cite></blockquote>
+<h2>Under the iceberg</h2>
+<p>Seven and a half minutes has no room for methods. Almost the entire weight of this talk rests on "we now have the ability," and that sentence rests on a 2022 paper from the Doudna and Banfield groups in <i>Nature Microbiology</i> (Rubin et al., 7: 34&ndash;47). The paper does two things: <b>ET-Seq</b> delivers insertable DNA into a community and sequences to see who actually took it up&nbsp;&mdash; a health check establishing <strong>who could be edited</strong>; <b>DART</b> is CRISPR guidance plus a transposase, inserting a stretch of DNA at a chosen site in a chosen species.</p>
+<p>But what was it tested on? First, a <strong>nine-member synthetic soil consortium</strong> the researchers assembled themselves, in which only the five species that grew to over 99% of the community took insertions reproducibly, and nothing below 0.5% abundance registered at all. Second, the "health-relevant" community: stool from a 90-day-old infant, grown up as a lab enrichment, in which 14 genomes above 0.1% abundance could be identified. ET-Seq's finding is a very plain sentence: <strong>E. coli was the only constituent of the community receiving insertions</strong>&nbsp;&mdash; unsurprising, the paper notes, because the other members above 1% abundance have not been shown to be editable even in isolation.</p>
+<p>And what went in? Resistance markers, aadA and bla. The precision is genuinely high&nbsp;&mdash; 100% and 99.2% of insertions landed within 20 base pairs of the intended site, and the paper notes markers can later be excised with a recombinase. But set that beside the line on stage about antibiotic overuse breeding resistance and the shape of the iceberg appears: <strong>in the 2022 demonstration, the thing being edited in was antibiotic resistance</strong>&nbsp;&mdash; because in a lab there is almost no other way to pull the edited strain out of a community.</p>
+<p>The paper also states its own limit: in more complex communities, a member at 1% abundance with an insertion efficiency below 0.1% falls under the reproducibly measurable range. Which means that the "editing entire communities" of 2023 was, on paper in 2022: <strong>editing, inside a synthetic or enriched community, the one member that was already easy to edit</strong>.</p>
+<p>Two other numbers have icebergs of their own. <strong>"Microbiome compositions can cut methane by up to 80%"</strong>: the feeding trial behind that magnitude is Roque et al. 2021 in <i>PLOS ONE</i>&nbsp;&mdash; 21 steers, 147 days, a daily dose of the red seaweed <i>Asparagopsis taxiformis</i>. Across the whole trial, methane yield fell 45% and 68% at the two doses; "80%" is the high-dose figure in one subgroup, the <strong>low-forage diet</strong> (the high-forage group managed 51.9%). The effect held for all 147 days, which does stand up. But it works because bromoform in the seaweed inhibits methanogens: it is a <strong>daily feed additive</strong>, not a one-off microbiome composition. So Doudna's "requires daily interventions at enormous expense" is accurate; what is stretched is the first half of the claim, which books an effect maintained by a chemical inhibitor to the account of "specific microbiome compositions."</p>
+<p><strong>"A link between a molecule and asthma"</strong>: this is the 2019 <i>Nature Microbiology</i> work from her UCSF collaborator Susan Lynch's group (Levan et al., 4: 1851&ndash;1861), and the molecule is <b>12,13-diHOME</b>, produced by bacterial epoxide hydrolase genes. The mechanistic chain is fairly complete: injected into mice it increased pulmonary inflammation and reduced regulatory T cells in the lungs; applied to human dendritic cells it cut anti-inflammatory cytokine secretion. But at the population link the authors' own words are "<strong>two small birth cohorts</strong>"&nbsp;&mdash; 41 and 50 infants, with half the key statistics in each not significant (in the cohort of 50, for instance, the odds ratio for the molecule's concentration is 1.51 with a confidence interval of 0.95&ndash;2.40, crossing 1). On stage she says "a promising link," which is not an overstatement&nbsp;&mdash; but 300 million set beside 41 and 50 is the real sense of scale in this talk.</p>
+<p>The biggest number on stage, by contrast, holds: microbiomes generating up to two-thirds of global methane matches the long-cited estimate that roughly 70% of global methane comes from methanogenesis.</p>
+<h2>What became of it</h2>
+<div class="fate"><p class="verdict">STILL OPEN · as of 2026-12</p><p>The platform really did advance, but mostly in another lab: in November 2025 a Columbia team achieved precise insertion editing of native bacteria inside live mouse guts. Neither of the talk's applications&nbsp;&mdash; cattle methane, childhood asthma&nbsp;&mdash; has published an animal or human trial result, and the project's own timeline is nearly up.</p></div>
+<p><strong>June 2023</strong>: IGI executive director Brad Ringeisen gave <i>MIT Technology Review</i> a schedule&nbsp;&mdash; <strong>four to six years</strong> to a human treatment, with cows sooner. In the same piece, Stanford microbiome scientist Justin Sonnenburg, who is not part of the project, named the unavoidable difficulty: everyone's baseline microbiome differs, so a therapy has to colonise and work across all of them.</p>
+<p><strong>13 November 2025</strong>: the field's hardest advance appeared in <i>Science</i>, from the Columbia University groups of Harris Wang and Samuel Sternberg (Gelsinger, Ronda et al., 390: eadx7604). The system is called <b>MetaEdit</b>: CRISPR-associated transposases plus a broadly conjugative vector, used to modify diverse native commensal bacteria from mice and humans directly. Two results are worth remembering: inside live mouse guts they installed a metabolic switch in native Bacteroides, letting researchers tune that organism's abundance with dietary inulin; and they edited segmented filamentous bacteria, an immunomodulatory small-intestinal species that <strong>cannot be cultured</strong>. That supplies exactly what the 2022 paper lacked: in vivo, and not the one organism that was already easy to edit. It came from two labs at another university and is not part of the $70 million programme.</p>
+<p>What that $70 million bought, meanwhile, is as of December 2026 still visible only upstream: in <strong>January 2026</strong> IGI received Google.org funding to use AI to find which microbes and which interactions control methane in the cow rumen&nbsp;&mdash; the targets are still being looked for; in <strong>November 2026</strong> IGI hosted a two-day international regulatory workshop on whether engineered microorganisms can be released into the open, using rumen microbiome editing for methane reduction as its model case. No published editing result in a live cow can be found, and no human asthma data.</p>
+<p>The larger context comes from Doudna herself. On <strong>15 December 2026</strong> <i>Nature</i> published Liam Drew's stocktake, "CRISPR was meant to transform medicine. What's holding it back?", which opens by quoting her: "The speed at which things are moving is astounding." But in the same piece she also says:</p>
+<blockquote><span class="en">The question is how to scale. How do we reach more people?</span><cite>&mdash; Jennifer Doudna, Nature, 2026-12-15</cite></blockquote>
+<p>The numbers annotate the question. By the end of 2026 there is exactly one approved CRISPR therapy&nbsp;&mdash; Casgevy, for sickle cell disease and &beta;-thalassaemia&nbsp;&mdash; started by just 750 people worldwide in three years, at roughly $3 million per person once the conditioning chemotherapy and hospital care are counted. The 2023 claim that CRISPR has already cured people of sickle cell disease is true; the scale on which it is true is three digits. A technology for which curing a single person is that expensive now has to go and edit communities of thousands of bacterial species inside a cow or an infant. The difficulty is not the editing. It is the delivery.</p>
+<p>So the verdict can only be "still open," and what is missing is clear: a published editing result in a live rumen; causal evidence in asthma larger than 41 and 50 people; and a legal, safe route for taking edited microbes out of the lab. The idea has not been overturned&nbsp;&mdash; on the contrary, its technical premise was shown in 2025 to be real. It simply has not yet become a fact about any cow, or any child.</p>
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · canary deployment</b>: "change one species in the community and leave the rest alone" has the same structure as patching a single instance in a running cluster&nbsp;&mdash; first probe which nodes are changeable (ET-Seq is a health check), then push the change to a chosen target, then watch whether overall behaviour drifts. The unlike part is what matters: a live system has a rollback button and a canary you can pull, whereas an edited bacterium reproduces itself and can pass the inserted gene sideways to its neighbours, so once an edit leaves the dish there is no undo&nbsp;&mdash; which is precisely the deployment-without-rollback that IGI sat down with regulators to discuss in late 2026.</li>
+<li><b>Complexity science · Elinor Ostrom on the commons</b>: a gut and a rumen are classic common-pool resources; antibiotics are blanket external regulation (everyone is affected, and it breeds evasion in the form of resistance), while precise editing resembles Ostrom's local rules, altering the incentives of one member. The unlike part: Ostrom's governance presupposes participants who can negotiate, monitor and punish, and bacteria hold no meetings, so the rules can only be installed from outside.</li>
+<li><b>Eastern and Western philosophy · dependent origination (prat&#299;tyasamutp&#257;da)</b>: Doudna's line that bacterial behaviours result from interactions within communities runs in the same direction as the Buddhist claim that things arise through conditions&nbsp;&mdash; properties live in relations, not in individuals. The difference is where it goes: Buddhism pushes on to "no intrinsic self," while this talk pushes to a very concrete engineering conclusion&nbsp;&mdash; if the cause sits in the relations, go and change one of them.</li>
+</ul></div>
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>CRISPR came from the immune mechanism bacteria use against viruses, and Doudna's thesis in this talk is to turn it back on bacteria themselves.</li>
+<li>Precision microbiome editing = Jill Banfield's metagenomics (seeing who is in a community and what they do) + CRISPR (changing one gene in one species).</li>
+<li>Fewer than 1% of the world's microbial species can be cultured in a lab; metagenomics made the other 99% readable and addressable for the first time.</li>
+<li>Antibiotics are carpet bombing that breeds resistance, probiotics and diet hit nothing in particular, faecal transplants stall on effectiveness and acceptance &mdash; the talk's only laugh lands on the last one.</li>
+<li>The talk was recorded on 17 April 2023, the same day TED's Audacious Project announced $70 million for the programme, which makes it a public funding pitch.</li>
+<li>In the 2022 paper behind "we now have the ability," the only member of the infant gut community successfully edited was E. coli, and what was inserted were antibiotic-resistance markers.</li>
+<li>"Microbiome compositions can cut methane by up to 80%" comes from a 147-day trial feeding red seaweed to 21 steers; 80% is one subgroup's figure, and the whole-trial yield reduction was 68%.</li>
+<li>The asthma lead points to the molecule 12,13-diHOME: the mechanistic experiments are complete, but the population evidence comes from two cohorts the authors themselves call small, of 41 and 50 infants.</li>
+<li>In November 2025 a Columbia University team used MetaEdit to edit native Bacteroides and unculturable segmented filamentous bacteria inside live mouse guts, supplying what the 2022 demonstration lacked.</li>
+<li>As of late 2026 the only approved CRISPR therapy has been started by 750 people in three years at about $3 million each &mdash; Doudna sums up the bottleneck as how to scale.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.ted.com/talks/jennifer_doudna_crispr_s_next_advance_is_bigger_than_you_think/transcript">TED official transcript: CRISPR's next advance is bigger than you think</a></span><span class="d">The sole source for every quotation and on-stage number here; 7 min 36 s, recorded 2023-04-17.</span></li>
+<li><span class="t"><a href="https://www.nature.com/articles/s41564-021-01014-7">Rubin et al., "Species- and site-specific genome editing in complex bacterial communities," Nature Microbiology 7: 34&ndash;47 (2022)</a></span><span class="d">The basis for "we now have the ability"; the nine-member synthetic soil consortium, E. coli as the only editable member of the infant gut community, and the resistance markers all come from here.</span></li>
+<li><span class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/31332384/">Levan et al., "Elevated faecal 12,13-diHOME concentration in neonates at high risk for asthma&hellip;," Nature Microbiology 4: 1851&ndash;1861 (2019)</a></span><span class="d">The original study behind the asthma lead: the mouse and dendritic-cell mechanism, plus the odds ratios and P values from "two small birth cohorts."</span></li>
+<li><span class="t"><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0247820">Roque et al., "Red seaweed (Asparagopsis taxiformis) supplementation reduces enteric methane by over 80 percent in beef steers," PLOS ONE (2021)</a></span><span class="d">The source of the on-stage "80%": 21 steers over 147 days, which is how this page shows it to be a low-forage subgroup figure obtained with a daily feed additive.</span></li>
+<li><span class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/41231980/">Gelsinger, Ronda et al., "Metagenomic editing of commensal bacteria in vivo using CRISPR-associated transposases," Science 390: eadx7604 (2025-11-13)</a></span><span class="d">The hardest evidence in "What became of it": editing native Bacteroides and unculturable segmented filamentous bacteria inside live mouse guts.</span></li>
+<li><span class="t"><a href="https://www.nature.com/articles/d41586-026-04036-5">Liam Drew, "CRISPR was meant to transform medicine. What's holding it back?", Nature 660: 634&ndash;636 (2026-12-15)</a></span><span class="d">Casgevy's 750 patients in three years, about $3 million per person, and Doudna's own "The question is how to scale."</span></li>
+</ul>
+</div>
+<footer>Talk Deepread &middot; one talk, and where its idea came from and went &middot; written 2026-12-19</footer>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>
