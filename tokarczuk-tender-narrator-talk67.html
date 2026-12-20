@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Olga Tokarczuk ·《温柔的叙述者》— 第一人称太吵了，她想要一个「第四人称」</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="tokarczuk-tender-narrator-talk67.en.html">English →</a></div>
+<header>
+<div class="kicker">诺贝尔文学奖演讲 · 2019</div>
+<h1>想念一个人，说明他在：一个要替万物说话的「第四人称」</h1>
+<p class="sub">Olga Tokarczuk ·《温柔的叙述者》（The Tender Narrator / Czuły narrator）</p>
+<div class="modebar"><button class="on" id="btn-pop">精华版</button><button id="btn-deep">完整版</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>一张六十年代初的黑白照片：一个年轻女人坐在旧收音机旁，收音机上有一只绿色的「眼睛」和两个旋钮。她没看镜头，神情有点哀伤。照片里的人是 Olga Tokarczuk 的母亲，那时候 Tokarczuk 还没出生。</p>
+<p>2019 年 12 月 7 日，Tokarczuk 在斯德哥尔摩从这张照片开讲。小时候她一次次问母亲为什么难过，回答总是：因为你还没出生，我已经想你了。孩子不服：想念不是失去之后才有的吗？</p>
+<blockquote><span class="en">“But it can also work the other way around,” she answered. “Missing a person means they’re there.”</span><span class="zh">「可它也能反过来，」她答道，「想念一个人，说明他在。」</span><cite>— Olga Tokarczuk，《The Tender Narrator》，2019</cite></blockquote>
+<p>Tokarczuk 说，一个从不信教的年轻女人，就这样给了她一样从前叫作「灵魂」的东西，也给了她「世上最伟大的温柔叙述者」。接下来的演讲，就是要把这位叙述者从一间波兰乡下的屋子，请到整个世界的尺度上去。</p>
+<p>她的诊断是：我们被第一人称淹没了。人人都在讲「我的故事」，像一个只有独唱者的合唱团，互相盖过。互联网本像是夸美纽斯（Comenius）「泛智」梦想的实现，结果却把人关进了彼此敌对的泡泡。读者被假新闻骗怕了，开始追问小说家：「你写的这事是真的吗？」她说每次听到这个问题，都觉得文学要完了。</p>
+<p>她给的解药，是一个「第四人称」叙述者：它装得下每个角色的视角，又能跨出每个角色的地平线，看得更多更远，可以不理会时间。为了说明万物怎样相连，她举了一个例子：1492 年 8 月 3 日哥伦布启航。病菌让美洲原住民几乎死绝，农田重新长成森林，森林吸走二氧化碳，地球变冷，小冰期又改变了欧洲的农业和贸易。</p>
+<p>她最后落在一个不起眼的词上：温柔（tenderness），「爱最谦卑的一种形式」。童话里被扔掉的破茶壶会诉苦，因为有人温柔地看着它。演讲结尾，开头那个逻辑又出现了一次：她想到那些还没出生的读者，心里是内疚和羞耻。这一回，被想念的是整个未来。</p>
+<p><strong>后来怎么样了？</strong>她用来作证的那条科学链，后来被削弱了。她那组数字对应的 2019 年论文认为，美洲人口大量死亡后的再造林，是 1600 年前后那次二氧化碳下降的一大原因，而那次下降的标志是 1610 年的一个骤降低点。2024 年一项冰芯研究认为，这次骤降多半是一组异常数据造成的假象，真实的情况是一个半世纪里缓慢的下降；再造林仍然可能是原因，只是不像台上讲的那样戏剧化。「第四人称」这个词后来成了评论界的常用词，Tokarczuk 也在自己的两部大部头小说里试过，评价有褒有贬。至于「第一人称太多」这个诊断，没有实验能检验，它仍是一位作家的判断。</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>演讲</b> The Tender Narrator（波兰语原题 Czuły narrator） · <b>场合</b> 诺贝尔文学奖演讲，瑞典学院，斯德哥尔摩 · 2019-12-07 · <b>篇幅</b> 七个编号段，英译本约 7,500 词 · <b>全文</b> <a href="https://www.nobelprize.org/prizes/literature/2018/tokarczuk/lecture/">NobelPrize.org（英译：Jennifer Croft、Antonia Lloyd-Jones）</a></div>
+<h2>那一刻</h2>
+<p>演讲的第一句是：「我有意识地经历的第一张照片，是我母亲在生下我之前的一张照片。」照片是黑白的，光线柔和，像春天的雨天。母亲坐在一台老收音机旁，那种带一只绿色「眼睛」、两个旋钮的收音机。转动乌木旋钮，天线的触须就扫过华沙、伦敦、卢森堡和巴黎；信号断掉时，小 Olga 相信那是触须在布拉格和纽约之间碰上了黑洞。</p>
+<p>她以为照片里的母亲是在调台找她，想知道她什么时候来、从哪儿来。母亲给的解释更奇怪：她难过，是因为孩子还没出生，她已经在想念了。</p>
+<blockquote><span class="en">“But it can also work the other way around,” she answered. “Missing a person means they’re there.”</span><span class="zh">「可它也能反过来，」她答道，「想念一个人，说明他在。」</span><cite>— Olga Tokarczuk，《The Tender Narrator》，2019</cite></blockquote>
+<p>Tokarczuk 说，这段对话把她的存在放到了时间之外，「在永恒甜美的近旁」。就算有一天她说「我迷失了」（I’m lost），开头的两个词仍然是「我是」（I am）。整篇演讲后来讲到互联网、气候和哥伦布，起点却是这么一个很小的私人场景。</p>
+<h2>讲的人，和那一年</h2>
+<p>Olga Tokarczuk 1962 年生于波兰西部，大学读的是心理学。她的长篇《云游》（Flights，波兰语 2007 年，英译 2017 年）由许多碎片拼成，演讲里那些「桥梁、螺母、螺栓、焊点」就出自这本书，它拿了 2018 年的布克国际奖。</p>
+<p>场合有点特殊。2018 年瑞典学院因性侵丑闻陷入内斗，当年文学奖暂停。2019 年 10 月 10 日，学院一次公布两年的奖：2018 年给 Tokarczuk，授奖词是「她的叙事想象力以百科全书式的热情，把跨越边界呈现为一种生命形式」；2019 年给奥地利作家 Peter Handke，他曾为米洛舍维奇辩护，这个决定当场引起争议。在波兰国内，执政党的文化部长 Piotr Gliński 说他读不完她的小说，极右翼政党「联盟」（Konfederacja）的议员在议会里说她「在波兰历史上撒谎」。她面对的，一边是全世界的读者，一边是一个为她吵翻了的祖国。</p>
+<p>演讲用波兰语写成，诺贝尔基金会同时发布了瑞典语和英语译本。本页引文取自英译本；这个波兰语题目里有一个英译没留住的双关，见「冰山下面」。</p>
+<h2>这场演讲，讲透</h2>
+<p>演讲分七个编号段。第一段讲照片；第四段，照片里的母亲回来给她读童话；第七段，「想念还没出生的人」被倒转成了对未来读者的愧疚。中间是一次越走越大的绕行。</p>
+<p>第二段从一个比喻起头：世界是一块布，我们每天在信息、电影、书和八卦的织布机上织它，「在这个意义上，世界是由词语构成的」。我们缺的是讲述此刻的方式，没有现成的语言、视角和寓言，只好把生锈的旧叙事硬套到未来上。</p>
+<p>最主要的病灶是第一人称。Tokarczuk 先承认它的功劳：它把世界从英雄和神祇的舞台变成了「和我们一样的人」的地方，让文学成了人人可以发言的广场。可当每个人都只讲自己：</p>
+<blockquote><span class="en">Paradoxically, however, this situation is akin to a choir made up of soloists only, voices competing for attention, all traveling similar routes, drowning one another out.</span><span class="zh">然而吊诡的是，这种局面就像一个全由独唱者组成的合唱团：一个个声音争夺注意，走着差不多的路线，彼此淹没。</span><cite>— Olga Tokarczuk，《The Tender Narrator》，2019</cite></blockquote>
+<p>她说我们丢掉的是寓言（parable）。读小说时，读者认同一个具体的人；读寓言时，读者必须放下自己的独特性，成为「每一个人」（Everyman），寓言因此能给不同的命运找到公分母。</p>
+<p>然后她把矛头转向别的病灶。类型文学原本只是书店排架的分类，后来成了作家照着写的蛋糕模子，「可预测被当成美德，平庸被当成成就」。电视剧集复活了山鲁佐德式的「中断的故事」（fabula interrupta），为了下一季永远不给结局，让观众上瘾。互联网本该实现十七世纪教育家夸美纽斯的「泛智论」（pansophism），结果把人分进互相敌视的泡泡，还被拿来操纵用户，她点了 Cambridge Analytica 的名。</p>
+<p>假新闻引出了演讲里最尖锐的一刻：</p>
+<blockquote><span class="en">I am often asked this incredulous question: “Is this thing you wrote really true?” And every time I feel this question bodes the end of literature.</span><span class="zh">常有人带着怀疑问我：「你写的这件事是真的吗？」每一次，我都觉得这个问题预示着文学的终结。</span><cite>— Olga Tokarczuk，《The Tender Narrator》，2019</cite></blockquote>
+<p>她反问：叫我怎么解释安娜·卡列尼娜和小熊维尼的本体论地位？亚里士多德说虚构总是某种真；E. M. Forster 区分过「国王死了，然后王后死了」（故事）和「国王死了，然后王后伤心而死」（情节）。文学从「为什么」开始，所以它回答的问题，维基百科答不了。</p>
+<p>第三、四段转向感受。透过屏幕看，世界变得扁平，「某处」有人渡海淹死，这样的消息在信息洪流里消散。她回到童年：母亲给她读安徒生，一只断了把手就被扔上垃圾堆的茶壶在诉苦。孩子听得流泪，因为她相信勺子刀叉是一家人、河流和森林是活的。后来世界碎成了互不相干的小块：午饭和养殖场无关，新衣服和亚洲某个破工厂无关。「世界正在死去，而我们没有察觉。」所以，「我怀念那另一个世界，茶壶的世界。」</p>
+<p>第五段是转折，从抱怨变成了证明。她说作家的头脑是「综合的头脑」，然后把镜头推到 1492 年 8 月 3 日西班牙帕洛斯港：阳光、码头工人、送行的家属、在跳板上踱步的海鸥。</p>
+<blockquote><span class="en">The moment that we can now see across time led to the death of 56 million of the almost 60 million native Americans.</span><span class="zh">我们如今能隔着时间看清的这一刻，导致了近 6000 万美洲原住民中 5600 万人的死亡。</span><cite>— Olga Tokarczuk，《The Tender Narrator》，2019</cite></blockquote>
+<p>她接着讲：原住民当时约占世界人口 10%；短短几年里，近 1.5 亿英亩耕地变回丛林，新植被吸走大量二氧化碳，地球降温。她特意说这是「解释小冰期开端的诸多科学假说之一」。然后是一串欧洲的后果：英荷转向贸易，鳕鱼南移，瑞典趁波罗的海封冻进军波兰。她说这已经不是一只「蝴蝶效应」的蝴蝶，而是无数只翅膀一起扇动。</p>
+<p>第六段亮出解药：</p>
+<blockquote><span class="en">I also dream of a new kind of narrator – a “fourth-person” one, who is not merely a grammatical construct of course, but who manages to encompass the perspective of each of the characters, as well as having the capacity to step beyond the horizon of each of them, who sees more and has a wider view, and who is able to ignore time.</span><span class="zh">我还梦想一种新的叙述者，一个「第四人称」的叙述者。它当然不只是一个语法构造，它能涵纳每个角色的视角，又有能力跨出每个角色的地平线，看得更多、视野更宽，而且能够无视时间。</span><cite>— Olga Tokarczuk，《The Tender Narrator》，2019</cite></blockquote>
+<p>她的原型是《圣经》里讲述创世的那位叙述者，他知道上帝的念头，还写下「神看着是好的」。「这是谁？谁知道上帝在想什么？」从那个位置看，一切相连，「我的」和「你的」之分变得可疑。她呼吁丢掉雅俗、类型、「民族文学」这些分类，信任碎片，因为碎片能组成星座。她说艺术家的角色也许是先让一件事物变得可以想象，「而被想象，是存在的第一阶段」。</p>
+<p>第七段给出了这个叙述者的发动机：温柔。写作时她必须让书里所有人和物「穿过」自己，把它们一一人格化。</p>
+<blockquote><span class="en">Tenderness is the most modest form of love.</span><span class="zh">温柔是爱最谦卑的一种形式。</span><cite>— Olga Tokarczuk，《The Tender Narrator》，2019</cite></blockquote>
+<p>温柔没有经文、誓言和徽章；它出现在我们仔细看着一个「不是自己」的存在的时候，「正是因为温柔，茶壶才开口说话」。文学靠这种温柔，把我们的经验送到还没出生的人那里。开头那张照片的逻辑在这里倒转：她想到未来的读者，怀着「内疚和羞耻」，因为气候和政治危机不是命运，是具体的决定。最后一句：她必须把故事讲得像世界是一个活的、单一的、正在成形的整体，而我们是其中渺小又有力量的一部分。</p>
+<h2>冰山下面</h2>
+<p><strong>一个英译没留住的双关。</strong>题目里的 czuły，波兰语既是「温柔的」，也是「灵敏的」，用来形容仪器的时候，就是灵敏度高。去读波兰语原文第一段：收音机天线的「触须」是 czułki，母亲像一台「czuły radar」，英译成「灵敏的雷达」（sensitive radar）。也就是说，第一段那台收音机已经提前给出了题目：温柔的叙述者首先是一台灵敏的接收器，能在噪声里捕捉微弱的信号。读英译的人只看到「温柔」，读波兰语的人同时听到「灵敏」。</p>
+<p><strong>哥伦布那条链，原始论文说了什么。</strong>这组数字和论证顺序，与伦敦大学学院 Koch、Brierley、Maslin、Lewis 2019 年在《第四纪科学评论》（Quaternary Science Reviews）上的论文高度吻合，演讲本身没有点它的名。论文汇总了 119 份区域人口估计，得出 1492 年美洲人口约 6050 万（四分位区间 4480 万至 7820 万），一个世纪后剩约 600 万，死亡约 5450 万，即 90%。弃耕后重新长成植被的土地约 5580 万公顷（区间 3900 万至 7840 万公顷），约合 1.38 亿英亩，演讲说的是「近 1.5 亿英亩」。「约占世界人口 10%」这个比例论文里没有。</p>
+<p>更要紧的是因果链的强度。论文估计这些植被固定了 7.4 Pg 碳（Pg 即十亿吨），相当于让大气二氧化碳下降 3.5 ppm；算上碳循环反馈和美洲以外的土地变化，约 5 ppm，占 1500 年代末到 1600 年代初那次 7–10 ppm 下降的 47–67%。至于降温：1577 至 1694 年是过去两千年里唯一一段全球同步变冷的时期，降了约 0.15°C；论文估计其中 20%–87%（中点约一半）可以归因于「大死亡」（Great Dying）。所以台上那句「这让地球变冷」，在原始论文里是「大约贡献了一次 0.15°C 降温的一半，误差很大」。Tokarczuk 说这是「诸多假说之一」，这个限定加得是对的。</p>
+<p>链条后半段那些欧洲的后果，荷兰圩田、鳕鱼南移、瑞典南下，论文里都没有，是她自己从气候史里接上的。其中「趁波罗的海封冻进军波兰」这一环，我们没有找到对应的记载；历史上最有名的踏冰行军，是 1658 年瑞典军队越过冰封的丹麦海峡去打丹麦。这条链修辞上一气呵成，史学上是几段强弱不一的推测串在一起。</p>
+<p><strong>她拼出来的那位《圣经》叙述者。</strong>她问是谁喊出「太初有道」（In the beginning was the word），又写下「神看着是好的」。前一句出自《约翰福音》第一章，后一句出自《创世记》第一章，两卷书、两位叙述者，被她合成了一位。</p>
+<p><strong>她在讲台上提出的，其实是她早就在用的。</strong>「第四人称」听起来像未来的蓝图，但她 2014 年的波兰语长篇《雅各布之书》（Księgi Jakubowe）里已经有一个这样的视点：老妇人 Yente 吞下护身符，悬在生死之间，从高处看着整部小说的人物和事件。《云游》的碎片结构，则是「信任碎片」那句话的现成样本。这场演讲更像一份回头写的宣言。2020 年她把演讲和其他文章编成文集，书名就叫《Czuły narrator》。</p>
+<h2>后来的命运</h2>
+<div class="fate"><p class="verdict">部分站住 · 截至 2026-12</p><p>她用来证明「万物相连」的那条科学链被削弱了一半：1610 年那次断崖式降碳多半是数据假象，缓慢的再造林碳汇仍然被认为说得通。「第四人称」成了评论界的通用词，她在自己的两部小说里实践过，评价褒贬不一。「第一人称太多」这个诊断本身无法检验。</p></div>
+<p><strong>科学那一半。</strong>Koch 等人的论文 2019 年 1 月上线，伦敦大学学院的新闻稿说 1492 年的「大死亡」导致二氧化碳下降、地球变冷，媒体广泛转载。一年后，Tokarczuk 把它带上了诺贝尔讲台。</p>
+<p>2021 年 4 月，Mark Bush 等人在《科学》（Science）上分析了亚马孙 39 个化石花粉记录：欧洲人到来后那里没有同步的再造林，多数地点的森林恢复比欧洲人到来早 300 到 600 年就开始了。限定是：它只看亚马孙，而 Koch 等人估算的耕地，大头在墨西哥、中美洲和安第斯山区。</p>
+<p>更直接的检验来自冰芯。「1610 年前后二氧化碳骤降」主要来自南极 Law Dome 冰芯，这个低点还被 Lewis 和 Maslin 提议作为「人类世」（Anthropocene）的起点标志，称作「Orbis 尖峰」。2024 年 3 月，Amy King 等人在《自然·通讯》（Nature Communications）上发表 Skytrain 冰芯的新数据，与 WAIS Divide 冰芯对照，两根冰芯里都没有那个尖锐低点。他们认为 Law Dome 的低点由少数异常数据点构成，真实情况是 1516 到 1670 年间每十年约 0.5 ppm 的缓慢下降，并且「1610 年的快速下降与哪怕最极端的土地利用情景都不相容」。但他们没有推翻再造林：土地利用的高端情景与这条缓慢曲线吻合得很好，足以解释这次下降；下降是自然的、人为的还是两者兼有，他们没下定论。</p>
+<p>所以台上那条链，今天更准确的说法是：美洲的人口灾难很可能留下了一个缓慢的碳汇，对那次小幅降温有贡献，贡献多大仍有争议，戏剧性的骤降多半不存在。</p>
+<p><strong>文学那一半。</strong>在波兰，文化部长 Gliński 说这篇演讲「有点天真」（a bit naïve），「缺少对波兰处境的透彻诊断」。这类批评针对的是政治立场，不是叙述者这个概念。</p>
+<p>在英语世界，检验来自她的小说。《雅各布之书》英译本（Jennifer Croft 译）2021 年出版，2022 年进入国际布克奖短名单。Jasmine Liu 在《芝加哥书评》（Chicago Review of Books）上把 Yente 读作「第四人称」的落地，也指出了难处：Yente 从不亲自叙述，读者读到的只是她的感知；把信任交给一个靠言语之外的洞察获得权威的叙述者，本身是个悖论。2024 年英译的《Empusium》（波兰语 2022 年出版）用一个集体的「我们」做叙述者，Christopher Tayler 2025 年在《纽约书评》上的书评标题就叫「In the Fourth Person」，他认为这本书算不上失败，但情节铺排拥挤、费力。</p>
+<p>「第四人称」这个说法活下来了，评论家用它描述她的书，波兰学界围绕 czuły 和 czułość 写了一批论文。可是「第一人称泛滥、寓言消失、我们因此看不见联系」这个总诊断，没有人拿数据检验过，它仍是一位作家对时代的判断。</p>
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>语言学 · 另指（obviative）</b>：Cree、Ojibwe 等阿尔冈昆语言把第三人称再分成「主近」和「另指」，有些语言学家把后者叫作「第四人称」。像在都超出了你我他，不像在方向正好相反：语法上的第四人称是退到边缘的那个「他」，她的第四人称是站到最高处的眼睛。</li>
+<li><b>佛学 · 因陀罗网</b>：华严宗说帝释天宫上的网，每个结一颗宝珠，每颗映出其他所有宝珠。这和「每个『这里』都连着『那里』」是同一图景；不同在于，网里没有一颗站在网外俯瞰的珠子。</li>
+<li><b>分布式系统 · Lamport 时钟与全局快照</b>：Leslie Lamport 1978 年证明，分布式系统里没有一个所有节点共享的「现在」，只有因果先后。一个「能无视时间、看见全部」的叙述者，正是分布式系统最拿不到的东西。Chandy 和 Lamport 后来给出的全局快照算法，是让每个节点记下自己那一块，再拼出一个前后一致的整体。几乎是「信任碎片」的工程版。不像在：拼出的快照不保证真实存在过，只保证不自相矛盾。</li>
+<li><b>量子力学 · 关系性量子力学</b>：Carlo Rovelli 认为物理状态只存在于系统之间的关系里，没有「从无处看」的视角。他和她都把关系放在第一位，但 Rovelli 正好否认了那个能看见一切关系的位置。</li>
+</ul></div>
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Tokarczuk 的诺贝尔演讲从母亲的一句话开讲：想念一个人不必等到失去，想念本身就说明那个人在。</li>
+<li>当代文学的主要病灶是第一人称泛滥：人人讲自己的故事，像一个只有独唱者的合唱团，彼此淹没。</li>
+<li>寓言让读者放下独特性、成为「每一个人」，从而给不同的命运找到公分母。</li>
+<li>互联网没有实现夸美纽斯的「泛智」梦想，反而把人分进互相敌视的信息泡泡。</li>
+<li>读者追问「你写的是真的吗」，在作家听来是文学终结的信号：小说回答的是「为什么」，不是「发生了什么」。</li>
+<li>「第四人称」叙述者能涵纳每个角色的视角，又能跨出他们的地平线、无视时间，看见万物之间的联系。</li>
+<li>温柔是爱最谦卑的形式，是把一切人格化的艺术；有了温柔，童话里被丢弃的茶壶才会开口诉苦。</li>
+<li>波兰语题目 Czuły narrator 里的 czuły 同时意味着「温柔」和「灵敏」，开头那台收音机就是一台灵敏的接收器。</li>
+<li>「哥伦布导致小冰期」的原始论文只把约一半的 0.15°C 降温归于美洲人口崩溃，误差区间是 20% 到 87%。</li>
+<li>2024 年的冰芯研究认为 1610 年那次二氧化碳骤降多半是数据假象，缓慢的再造林碳汇仍然说得通。</li>
+</ol>
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.nobelprize.org/prizes/literature/2018/tokarczuk/lecture/">Olga Tokarczuk, “The Tender Narrator”, Nobel Lecture, 7 December 2019</a></span><span class="d">诺贝尔基金会发布的英译全文，本页所有引语都出自这里；czuły、czułki、czwartoosobowy 等词对照的是同页的<a href="https://www.nobelprize.org/uploads/2019/12/tokarczuk-lecture-polish-2.pdf">波兰语原文 PDF</a>。</span></li>
+<li><span class="t"><a href="https://eprints.whiterose.ac.uk/id/eprint/154711/">Koch, Brierley, Maslin &amp; Lewis, “Earth system impacts of the European arrival and Great Dying in the Americas after 1492”, Quaternary Science Reviews 207 (2019)</a></span><span class="d">哥伦布降温链的科学来源；「冰山」一节里的人口、土地、碳和降温数字都出自这篇论文。</span></li>
+<li><span class="t"><a href="https://www.nature.com/articles/s41467-024-45894-9">King et al., “Reconciling ice core CO2 and land-use change following New World-Old World contact”, Nature Communications 15 (2024)</a></span><span class="d">Skytrain 冰芯对 1610 年二氧化碳骤降的重新检验，是判词里「削弱一半」的主要依据。</span></li>
+<li><span class="t"><a href="https://centaur.reading.ac.uk/97776">Bush et al., “Widespread reforestation before European influence on Amazonia”, Science 372 (2021)</a></span><span class="d">亚马孙 39 个花粉记录，没有找到欧洲人到来后的同步再造林。</span></li>
+<li><span class="t"><a href="https://chireviewofbooks.com/2022/02/28/the-books-of-jacob/">Jasmine Liu, review of The Books of Jacob, Chicago Review of Books (2022)</a></span><span class="d">把 Yente 读作「第四人称」的实践，并指出它的悖论；配合 Christopher Tayler 在<a href="https://www.nybooks.com/articles/2025/10/23/in-the-fourth-person-the-empusium-olga-tokarczuk/">《纽约书评》</a>上对《Empusium》的书评。</span></li>
+<li><span class="t"><a href="https://discovery.ucl.ac.uk/id/eprint/10105488/1/2020.Tokarczuk.Nobel.K.Zechenter.pdf">Katarzyna Zechenter, “From ‘Poland’s Genius’ to the World as ‘a living, single entity’”, The Polish Review 66.2 (2021)</a></span><span class="d">把这篇演讲放在历代波兰诺奖演讲里读，Gliński 和 Konfederacja 的反应引自这里。</span></li>
+</ul>
+</div>
+<footer>演讲精读 · 一场演讲，一个想法的来龙去脉 · 写于 2026-12-20</footer>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>

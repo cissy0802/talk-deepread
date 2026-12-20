@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Olga Tokarczuk · “The Tender Narrator” — too many first persons; she wants a fourth</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#0e1311;color:#b6c2cf;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#5ee6a8;text-decoration:none;border:1px solid rgba(94,230,168,.28);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#e8d46b;color:#e8d46b}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(94,230,168,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#e8d46b;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#5ee6a8 0%,#e8d46b 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#7d8794;font-size:.92rem}
+.modebar{display:flex;gap:8px;margin:22px 0 8px;padding:5px;background:rgba(255,255,255,.03);border:1px solid rgba(94,230,168,.14);border-radius:24px;width:fit-content}
+.modebar button{background:none;border:none;color:#7d8794;font:inherit;font-size:.86rem;font-weight:600;padding:6px 18px;border-radius:20px;cursor:pointer;transition:all .15s}
+.modebar button.on{background:linear-gradient(135deg,rgba(94,230,168,.22),rgba(232,212,107,.18));color:#d5dce4;box-shadow:inset 0 0 0 1px rgba(232,212,107,.28)}
+h2{font-size:1.24rem;color:#d5dce4;margin:44px 0 14px;padding-left:13px;border-left:3px solid #5ee6a8;line-height:1.45}
+h3{font-size:1.04rem;color:#e8d46b;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#e2e8f0}
+a{color:#5ee6a8;text-decoration:none;border-bottom:1px solid rgba(94,230,168,.3)}
+a:hover{color:#e8d46b;border-color:#e8d46b}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #e8d46b;border-radius:0 8px 8px 0;color:#c8d2dc}
+blockquote .en{display:block;font-style:italic;color:#93a1ae;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#7d8794;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(232,212,107,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(232,212,107,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#e8d46b}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#93a1ae;border:1px solid rgba(94,230,168,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(94,230,168,.04)}
+.meta-card b{color:#e8d46b;font-weight:600}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#7d8794;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#d5dce4}
+.reads .d{font-size:.9rem;color:#9aa6b2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(94,230,168,.14);font-size:.82rem;color:#5f6b77;font-family:"SF Mono",Menlo,monospace}
+.fate{border:1px solid rgba(232,212,107,.3);border-radius:10px;padding:4px 20px;margin:20px 0;background:rgba(232,212,107,.04)}
+.fate .verdict{font-family:"SF Mono",Menlo,monospace;font-size:.8rem;color:#e8d46b;letter-spacing:1px;margin-top:12px}
+.crossx{border:1px solid rgba(94,230,168,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(94,230,168,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#e8d46b}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(94,230,168,.3);border-radius:12px;background:rgba(94,230,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(94,230,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#5ee6a8}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="tokarczuk-tender-narrator-talk67.html">中文 →</a></div>
+<header>
+<div class="kicker">Nobel Lecture in Literature · 2019</div>
+<h1>Missing someone means they are there: a “fourth-person” narrator who speaks for everything</h1>
+<p class="sub">Olga Tokarczuk · “The Tender Narrator” (Czuły narrator)</p>
+<div class="modebar"><button class="on" id="btn-pop">Short</button><button id="btn-deep">Full</button></div>
+</header>
+<div class="mode-pop" id="mode-pop">
+<p>A black-and-white photograph from the early sixties: a young woman sits beside an old radio, the kind with a green “eye” and two dials. She is not looking at the camera, and she looks sad. She is Olga Tokarczuk’s mother, and Tokarczuk has not been born yet.</p>
+<p>On 7 December 2019, in Stockholm, Tokarczuk opened her Nobel lecture with that photograph. As a child she kept asking her mother why she was sad, and always got the same answer: because you weren’t born yet, and I already missed you. The child objected. Don’t you miss someone only after you’ve lost them?</p>
+<blockquote><span class="en">“But it can also work the other way around,” she answered. “Missing a person means they’re there.”</span><cite>— Olga Tokarczuk, “The Tender Narrator”, 2019</cite></blockquote>
+<p>With that, Tokarczuk said, a young woman who was never religious gave her something once known as a soul, and with it “the world’s greatest tender narrator.” The rest of the lecture takes that narrator out of a room in the Polish countryside and sets it to work on the scale of the whole world.</p>
+<p>Her diagnosis is that we are drowning in the first person. Everyone is telling “my story,” like a choir made up only of soloists, each voice drowning out the rest. The internet looked like the fulfilment of Comenius’s seventeenth-century dream of universal knowledge, and instead sealed people into hostile little bubbles. Readers burned by fake news now ask novelists, “Is this thing you wrote really true?” Each time she hears it, she says, it sounds like the end of literature.</p>
+<p>Her remedy is a “fourth-person” narrator: one that can hold every character’s perspective, step beyond each of their horizons, see further, and ignore time. To show how everything connects, she takes 3 August 1492, the day Columbus sailed. European diseases nearly wiped out the native Americans, their fields grew back into forest, the forest drew down carbon dioxide, the Earth cooled, and the Little Ice Age reshaped European farming and trade.</p>
+<p>She lands on a modest word: tenderness, “the most modest form of love.” In a fairy tale, a broken teapot thrown on the trash heap can complain, because someone is looking at it tenderly. At the end, the logic of the opening comes back once more: she thinks of readers not yet born, with guilt and shame. This time, what is being missed is the whole future.</p>
+<p><strong>What happened next?</strong> The science she used as evidence has since been weakened. The 2019 paper behind her numbers argued that reforestation after the Great Dying was a major cause of the drop in carbon dioxide around 1600, a drop marked by a sharp low point at 1610. A 2024 ice-core study argues that the sharp low is probably an artefact of a few anomalous data points, and that the real change was a slow decline over a century and a half. Reforestation may still be the cause, just less dramatically than she told it. “Fourth person” has become a standard term among critics, and Tokarczuk has tried it out in two big novels, with mixed reviews. Her claim that there are too many first persons cannot be tested by any experiment. It remains a writer’s judgment.</p>
+</div>
+<div class="mode-deep" hidden="" id="mode-deep">
+<div class="meta-card"><b>Lecture</b> The Tender Narrator (Polish: Czuły narrator) · <b>Venue</b> Nobel Lecture, Swedish Academy, Stockholm · 2019-12-07 · <b>Length</b> seven numbered sections, about 7,500 words in English · <b>Text</b> <a href="https://www.nobelprize.org/prizes/literature/2018/tokarczuk/lecture/">NobelPrize.org (tr. Jennifer Croft and Antonia Lloyd-Jones)</a></div>
+<h2>The moment</h2>
+<p>The lecture’s first sentence: “The first photograph I ever experienced consciously is a picture of my mother from before she gave birth to me.” The light is soft and rainy, probably spring. Her mother sits beside a radio with a green eye and two dials. Turning its ebony knob moved the antennae’s feelers across Warsaw, London, Luxembourg and Paris. When the sound faltered, little Olga believed the feelers had stumbled onto black holes somewhere between Prague and New York.</p>
+<p>She imagined her mother was tuning the radio to find her: when would she arrive, and from where? Her mother’s explanation was stranger. She was sad because her child had not been born yet, and she already missed her.</p>
+<blockquote><span class="en">“But it can also work the other way around,” she answered. “Missing a person means they’re there.”</span><cite>— Olga Tokarczuk, “The Tender Narrator”, 2019</cite></blockquote>
+<p>That exchange, Tokarczuk says, placed her existence out of time, “in the sweet vicinity of eternity.” Even if she were to say “I’m lost,” the sentence would still begin with “I am.” The lecture goes on to the internet, the climate and Columbus, but it starts from this small private scene.</p>
+<h2>The speaker, and the year</h2>
+<p>Olga Tokarczuk was born in 1962 in western Poland and studied psychology at university. Her novel Flights (Polish 2007, English 2017) is built from many fragments; the “bridges, nuts, bolts, welded joints and connectors” she mentions in the lecture come from that book, which won the 2018 Man Booker International Prize.</p>
+<p>The occasion was unusual. In 2018 the Swedish Academy fell into infighting over a sexual-abuse scandal, and that year’s literature prize was postponed. On 10 October 2019 the Academy announced two years at once: 2018 to Tokarczuk, “for a narrative imagination that with encyclopedic passion represents the crossing of boundaries as a form of life,” and 2019 to the Austrian writer Peter Handke, whose past defence of Milošević made the choice controversial on the spot. At home, the culture minister of Poland’s ruling party, Piotr Gliński, said he could not finish her novels, and a member of parliament from the far-right Konfederacja said she “lies about Polish history.” On one side of her audience were readers around the world; on the other, a country that was fighting over her.</p>
+<p>She wrote the lecture in Polish; the Nobel Foundation published Swedish and English translations alongside it. Quotations here are from the English translation. The Polish title holds a double meaning that the English could not keep; see “Below the waterline.”</p>
+<h2>The talk, in full</h2>
+<p>The lecture has seven numbered sections. Section 1 is the photograph. In section 4, the woman in the photograph returns to read her fairy tales. In section 7, missing someone not yet born turns into guilt toward future readers. In between is a widening detour.</p>
+<p>Section 2 opens with a metaphor: the world is a fabric we weave daily on the looms of information, films, books and gossip, and “in this sense, the world is made of words.” What we lack is a way to narrate the present. Without the language, the points of view or the fables, we force rusty old narratives onto the future.</p>
+<p>The chief problem is the first person. Tokarczuk first gives it its due: it turned the world from a stage for heroes and gods into a place “for people just like us,” and made literature an agora where anyone can speak. But when everyone speaks only of themselves:</p>
+<blockquote><span class="en">Paradoxically, however, this situation is akin to a choir made up of soloists only, voices competing for attention, all traveling similar routes, drowning one another out.</span><cite>— Olga Tokarczuk, “The Tender Narrator”, 2019</cite></blockquote>
+<p>What we have lost, she says, is the parable. Reading a novel, you identify with a particular person. Reading a parable, you must give up your distinctness and become the Everyman, which is how a parable finds a common denominator for very different fates.</p>
+<p>Then she turns to other problems. Genre began as a way for booksellers to arrange shelves and became a cake mold writers work to, “their predictability considered a virtue, their banality an achievement.” TV series have revived Scheherazade’s fabula interrupta, the endlessly broken-off story: there is never an ending, because there must be another season, and the viewer gets hooked. The internet should have realised the “pansophism” of the seventeenth-century educator John Amos Comenius. Instead it sorted people into mutually hostile bubbles and was used to program their behaviour; she names Cambridge Analytica.</p>
+<p>Fake news leads to the sharpest moment in the lecture:</p>
+<blockquote><span class="en">I am often asked this incredulous question: “Is this thing you wrote really true?” And every time I feel this question bodes the end of literature.</span><cite>— Olga Tokarczuk, “The Tender Narrator”, 2019</cite></blockquote>
+<p>How, she asks, is she supposed to explain the ontological status of Anna Karenina or Winnie the Pooh? Aristotle said fiction is always a kind of truth. E. M. Forster drew the line between “The king died and then the queen died” (a story) and “The king died, and then the queen died of grief” (a plot). Literature begins with “why,” so it asks questions Wikipedia cannot answer.</p>
+<p>Sections 3 and 4 turn to feeling. Seen through glass screens, the world goes flat: “somewhere” people drown crossing the sea, and the news dissolves in the flood. She goes back to childhood. Her mother read her a Hans Christian Andersen tale in which a teapot, thrown on the trash heap once its handle broke, complains about its treatment. The child cried, because she believed the spoons and forks were a family and rivers and forests were alive. Later the world broke into unconnected bits: lunch has nothing to do with a stock farm, a new top nothing to do with a shabby factory in Asia. “The world is dying, and we are failing to notice.” So: “This is why I long for that other world, the world of the teapot.”</p>
+<p>Section 5 is the turn, from complaint to demonstration. The writer’s mind, she says, is a synthetic mind. Then she puts us on the quay at Palos in Spain on 3 August 1492: sunshine, stevedores, families saying goodbye, seagulls strutting up and down the loading ramp.</p>
+<blockquote><span class="en">The moment that we can now see across time led to the death of 56 million of the almost 60 million native Americans.</span><cite>— Olga Tokarczuk, “The Tender Narrator”, 2019</cite></blockquote>
+<p>She goes on. The native Americans were then about 10 percent of the world’s population. In just a few years almost 150 million acres of farmland turned to jungle, the new growth drew down carbon dioxide, and the Earth cooled. She is careful to call this “one of many scientific hypotheses” for the onset of the Little Ice Age. Then comes a chain of European consequences: England and Holland turned to trade, the cod moved south, and Sweden marched on Poland across the frozen Baltic. This is no longer one butterfly flapping its wings, she says, but an infinite number of them.</p>
+<p>Section 6 offers the remedy:</p>
+<blockquote><span class="en">I also dream of a new kind of narrator – a “fourth-person” one, who is not merely a grammatical construct of course, but who manages to encompass the perspective of each of the characters, as well as having the capacity to step beyond the horizon of each of them, who sees more and has a wider view, and who is able to ignore time.</span><cite>— Olga Tokarczuk, “The Tender Narrator”, 2019</cite></blockquote>
+<p>Her model is the Bible’s narrator of the creation, who knows God’s thoughts and writes down “And God saw that it was good.” “Who is this, who knows what God thought?” From that vantage everything is connected, and the line between “mine” and “yours” starts to blur. She asks us to drop highbrow and lowbrow, genre, and “national literatures,” and to trust fragments, because fragments make constellations. Perhaps, she says, the artist’s role is to make something imaginable, “and being imagined is the first stage of existence.”</p>
+<p>Section 7 supplies the narrator’s engine: tenderness. When she writes, she has to let every being and object in the book pass through her and personify each one.</p>
+<blockquote><span class="en">Tenderness is the most modest form of love.</span><cite>— Olga Tokarczuk, “The Tender Narrator”, 2019</cite></blockquote>
+<p>Tenderness has no scripture, no oaths and no emblems. It appears whenever we look closely and carefully at a being that is not our “self”: “It is thanks to tenderness that the teapot starts to talk.” Through it, literature carries our experience to people not yet born. Here the logic of the photograph turns around. She thinks of those future readers “with a sense of guilt and shame,” because the climate and political crises are not fate but specific decisions. Her last line: she must tell stories as if the world were a living, single entity, constantly forming before our eyes, and as if we were a small and at the same time powerful part of it.</p>
+<h2>Below the waterline</h2>
+<p><strong>A double meaning the English could not keep.</strong> The Polish czuły means both “tender” and “sensitive,” as a sensitive instrument is. In the Polish first section, the radio antennae’s feelers are czułki, and her mother is like a “czuły radar,” translated as “sensitive radar.” So the radio in the opening already gives away the title: the tender narrator is first of all a sensitive receiver, able to pick up faint signals through noise. English readers see only “tender”; Polish readers hear “sensitive” as well.</p>
+<p><strong>The Columbus chain, as the original paper tells it.</strong> Her numbers and the order of her argument closely match a 2019 paper by Koch, Brierley, Maslin and Lewis of University College London in Quaternary Science Reviews, though the lecture never names it. Pooling 119 regional population estimates, the paper puts the population of the Americas in 1492 at about 60.5 million (interquartile range 44.8 to 78.2 million), with about 6 million left a century later: roughly 54.5 million deaths, or 90 percent. Land that reverted to vegetation after abandonment comes to about 55.8 million hectares (range 39.0 to 78.4), or about 138 million acres; the lecture says “almost 150 million acres.” The “10 percent of the world’s population” figure is not in the paper.</p>
+<p>The bigger issue is how strong the causal chain is. The paper estimates that the regrowth took up 7.4 Pg of carbon (a petagram is a billion tonnes), equal to a 3.5 ppm fall in atmospheric CO2. With carbon-cycle feedbacks and land-use change outside the Americas added, the total is about 5 ppm, or 47 to 67 percent of the 7 to 10 ppm decline in the late 1500s and early 1600s. On temperature: 1577 to 1694 was the only period of significant global cooling in two thousand years, about 0.15°C. The paper attributes 20 to 87 percent of that cooling, with a midpoint of about half, to the Great Dying. So the line on stage, “that in turn lowered the global temperature,” becomes in the paper “contributed roughly half of a 0.15°C cooling, with wide error bars.” Tokarczuk’s hedge, “one of many hypotheses,” was the right one.</p>
+<p>The European consequences in the second half of her chain (Dutch polders, the cod moving south, Sweden heading south) are not in the paper. She added them from climate history. For Sweden crossing the frozen Baltic to fight Poland, we found no matching record. The best-known march across sea ice was Sweden’s 1658 crossing of the frozen Danish straits, against Denmark. The chain flows well as rhetoric; as history, it strings together guesses of uneven strength.</p>
+<p><strong>The biblical narrator she assembled.</strong> She asks who calls out “In the beginning was the word” and also writes “And God saw that it was good.” The first line opens the Gospel of John; the second comes from the first chapter of Genesis. Two books and two narrators, merged into one.</p>
+<p><strong>What she proposed on stage, she was already doing.</strong> The “fourth person” sounds like a plan for the future, but her 2014 Polish novel The Books of Jacob (Księgi Jakubowe) already has such a vantage point: the old woman Yente swallows an amulet and hangs between life and death, watching the whole novel from above. The fragment structure of Flights is a ready example of “trust fragments.” The lecture reads more like a manifesto written after the fact. In 2020 she collected it with other essays in a volume titled Czuły narrator.</p>
+<h2>What happened next</h2>
+<div class="fate"><p class="verdict">PARTLY HOLDS · AS OF 2026-12</p><p>Half the scientific chain she used to show that everything is connected has been weakened: the cliff-edge CO2 drop of 1610 is probably a data artefact, while a slow reforestation carbon sink still looks plausible. “Fourth person” has become a critics’ term, and she has put it to work in two novels to mixed reviews. Her diagnosis of too many first persons cannot be tested.</p></div>
+<p><strong>The science.</strong> Koch and colleagues published online in January 2019, and UCL’s press release said the “Great Dying” of 1492 led to lower CO2 and a cooler planet. The story was widely picked up. A year later Tokarczuk brought it to the Nobel podium.</p>
+<p>In April 2021, Mark Bush and colleagues published an analysis of 39 fossil pollen records from Amazonia in Science. They found no synchronous reforestation after Europeans arrived; at most sites, forest recovery had begun 300 to 600 years earlier. The limit is that it covers Amazonia only, while most of the farmland in Koch’s estimate lay in Mexico, Central America and the Andes.</p>
+<p>The more direct test came from ice cores. The sharp CO2 drop around 1610 rests mainly on the Law Dome core from Antarctica, and Lewis and Maslin had proposed that low point as the start marker of the Anthropocene, the “Orbis Spike.” In March 2024, Amy King and colleagues published new data from the Skytrain ice core in Nature Communications and compared them with the WAIS Divide core. Neither core shows the sharp low. They argue that the Law Dome minimum is made up of a few anomalous data points, and that the real change was a slow decline of about 0.5 ppm per decade from 1516 to 1670. They add that “a rapid decrease in CO2 at 1610 CE is incompatible with even the most extreme land-use change scenarios.” But they do not throw out reforestation: the high-end land-use scenarios fit the slow curve well and are enough to explain it. Whether the decline was natural, human-caused or both, they leave open.</p>
+<p>So the chain from the podium is now better put this way: the demographic catastrophe in the Americas probably left behind a slow carbon sink that contributed to a small cooling. How much it contributed is still disputed, and the dramatic plunge probably never happened.</p>
+<p><strong>The literature.</strong> In Poland, culture minister Gliński called the lecture “a bit naïve” and “lacking a penetrating diagnosis of the Polish situation.” That criticism targeted her politics, not the idea of the narrator.</p>
+<p>In English, the test came through her novels. The Books of Jacob, translated by Jennifer Croft, appeared in 2021 and was shortlisted for the 2022 International Booker Prize. In the Chicago Review of Books, Jasmine Liu read Yente as the fourth person made real and named the difficulties. Yente never narrates herself; readers get only her perceptions. And placing trust in a narrator whose authority rests on insight beyond language is itself a paradox. The Empusium (Polish 2022, English 2024, translated by Antonia Lloyd-Jones) uses a collective “we” as narrator. Christopher Tayler’s 2025 review in The New York Review of Books is titled “In the Fourth Person.” He judges the book not a failure, but finds its plotting congested and laboured.</p>
+<p>The phrase “fourth person” itself has survived: critics use it to describe her books, and Polish scholars have written a body of papers on czuły and czułość. But nobody has tested her overall diagnosis (first-person narratives everywhere, the parable gone, connections lost from view) against data. It remains a writer’s judgment of her time.</p>
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Linguistics · the obviative</b>: Algonquian languages such as Cree and Ojibwe split the third person into a proximate and an obviative, and some linguists call the obviative the “fourth person.” Both go beyond I, you and he. But they point in opposite directions: the grammatical fourth person is the “he” pushed to the margin; hers is the eye at the top.</li>
+<li><b>Buddhism · Indra’s net</b>: Huayan Buddhism pictures a net over Indra’s palace with a jewel at every knot, each reflecting all the others. It is the same picture as every gesture “here” being connected to a gesture “there”. The difference is that no jewel sits outside the net looking down.</li>
+<li><b>Distributed systems · Lamport clocks and global snapshots</b>: Leslie Lamport showed in 1978 that a distributed system has no shared “now,” only causal order. A narrator who “is able to ignore time” and sees everything is exactly what such systems cannot have. The Chandy–Lamport snapshot has each node record its own piece and assembles a consistent whole, almost an engineering version of “trust fragments.” The difference: the snapshot is not guaranteed to be a state that ever actually existed, only one that does not contradict itself.</li>
+<li><b>Quantum mechanics · relational quantum mechanics</b>: Carlo Rovelli holds that physical states exist only in relations between systems, with no view from nowhere. Both put relations first, but Rovelli denies exactly the vantage from which all relations could be seen.</li>
+</ul></div>
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Tokarczuk’s Nobel lecture opens with her mother’s claim that missing someone does not require loss; missing them shows they are there.</li>
+<li>The main ailment of contemporary literature is too much first person: everyone tells their own story, like a choir of soloists drowning each other out.</li>
+<li>A parable makes readers give up their distinctness and become the Everyman, which lets it find a common denominator for different fates.</li>
+<li>The internet did not fulfil Comenius’s dream of pansophism; it sorted people into mutually hostile information bubbles.</li>
+<li>A reader asking “is this really true?” sounds to a writer like the end of literature, because fiction answers “why,” not “what happened.”</li>
+<li>A “fourth-person” narrator holds every character’s perspective, steps beyond their horizons, ignores time and sees how everything connects.</li>
+<li>Tenderness is the modest love that personifies things; it is what makes the discarded teapot in Andersen’s tale speak.</li>
+<li>The Polish title Czuły narrator means both tender and sensitive narrator, and the radio in the opening is a sensitive receiver.</li>
+<li>The original paper behind “Columbus caused the Little Ice Age” attributes about half of a 0.15°C cooling to the Americas’ collapse, with a 20–87 percent range.</li>
+<li>A 2024 ice-core study finds the sharp 1610 CO2 drop is likely a data artefact, while a slow reforestation carbon sink remains plausible.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.nobelprize.org/prizes/literature/2018/tokarczuk/lecture/">Olga Tokarczuk, “The Tender Narrator”, Nobel Lecture, 7 December 2019</a></span><span class="d">The Nobel Foundation’s full English translation, source of every quotation here. Words like czuły, czułki and czwartoosobowy were checked against the <a href="https://www.nobelprize.org/uploads/2019/12/tokarczuk-lecture-polish-2.pdf">Polish original (PDF)</a>.</span></li>
+<li><span class="t"><a href="https://eprints.whiterose.ac.uk/id/eprint/154711/">Koch, Brierley, Maslin &amp; Lewis, “Earth system impacts of the European arrival and Great Dying in the Americas after 1492”, Quaternary Science Reviews 207 (2019)</a></span><span class="d">The science behind the Columbus chain; all population, land, carbon and temperature figures in “Below the waterline.”</span></li>
+<li><span class="t"><a href="https://www.nature.com/articles/s41467-024-45894-9">King et al., “Reconciling ice core CO2 and land-use change following New World-Old World contact”, Nature Communications 15 (2024)</a></span><span class="d">The Skytrain ice-core re-examination of the 1610 drop; the main basis for “weakened by half” in the verdict.</span></li>
+<li><span class="t"><a href="https://centaur.reading.ac.uk/97776">Bush et al., “Widespread reforestation before European influence on Amazonia”, Science 372 (2021)</a></span><span class="d">Thirty-nine Amazonian pollen records, with no synchronous reforestation after European arrival.</span></li>
+<li><span class="t"><a href="https://chireviewofbooks.com/2022/02/28/the-books-of-jacob/">Jasmine Liu, review of The Books of Jacob, Chicago Review of Books (2022)</a></span><span class="d">Reads Yente as the fourth person in practice and names its paradox; paired with Christopher Tayler’s review of The Empusium in <a href="https://www.nybooks.com/articles/2025/10/23/in-the-fourth-person-the-empusium-olga-tokarczuk/">The New York Review of Books</a>.</span></li>
+<li><span class="t"><a href="https://discovery.ucl.ac.uk/id/eprint/10105488/1/2020.Tokarczuk.Nobel.K.Zechenter.pdf">Katarzyna Zechenter, “From ‘Poland’s Genius’ to the World as ‘a living, single entity’”, The Polish Review 66.2 (2021)</a></span><span class="d">Reads the lecture alongside earlier Polish Nobel lectures; source of the Gliński and Konfederacja reactions.</span></li>
+</ul>
+</div>
+<footer>Talk Deep-Read · one talk, the life of one idea · written 2026-12-20</footer>
+</div>
+<script>
+(function(){
+  var pop=document.getElementById('mode-pop'),deep=document.getElementById('mode-deep');
+  var bp=document.getElementById('btn-pop'),bd=document.getElementById('btn-deep');
+  function set(m){
+    var isDeep=(m==='deep');
+    pop.hidden=isDeep; deep.hidden=!isDeep;
+    bp.classList.toggle('on',!isDeep); bd.classList.toggle('on',isDeep);
+    try{localStorage.setItem('ll-mode',m);}catch(e){}
+  }
+  bp.addEventListener('click',function(){set('pop');});
+  bd.addEventListener('click',function(){set('deep');});
+  var saved=null; try{saved=localStorage.getItem('ll-mode');}catch(e){}
+  set(saved==='deep'?'deep':'pop');
+})();
+</script>
+</body></html>
